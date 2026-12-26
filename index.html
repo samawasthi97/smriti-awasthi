@@ -87,6 +87,20 @@ button{font-family:inherit}
 .sB{right:19vw;top:calc(var(--bar-h) + 5vh);width:25vh;height:21vh}
 .sC{left:21vw;bottom:6vh;width:17vh;height:27vh}
 .sD{right:20vw;bottom:6vh;width:21vh;height:30vh}
+a.fc{display:block}
+a.fc.note{display:flex}
+.fc.go{pointer-events:auto}
+.fc.go.out{pointer-events:none}
+.fc .mf,.fs .mf{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.fs.has .word{z-index:1;text-shadow:0 2px 24px rgba(0,0,0,.45)}
+.fc .tag{z-index:1;text-shadow:0 1px 6px rgba(0,0,0,.45)}
+.fc.note.list{height:auto;width:max(25vh,170px);justify-content:flex-start;gap:4px;padding:12px}
+.fc.list ul{list-style:none;margin:4px 0 0;padding:0;font-size:clamp(9.5px,1.45vh,12px);font-weight:500;line-height:1.3}
+.fc.list li{padding:2px 0;border-top:1px solid var(--line)}
+.fc.note .ig{display:block;background:#fff;border-radius:5px;padding:7px 8px;font-size:11px;font-weight:600;overflow-wrap:anywhere}
+.fc.note.sC{justify-content:flex-start;gap:8px;width:max(17vh,142px);padding:12px}
+.mhi{display:none}
+@media(max-width:760px){.stage .fc.sA,.stage .fc.sC,.stage .fc.sD,.stage .fc.sB.list{display:none}.mhi{display:grid;gap:10px;padding:20px;position:relative;z-index:3;background:var(--bg)}.mhi .fc{position:static;width:100%!important;height:auto}.mhi .fc.sA,.mhi .fc.sC,.mhi .fc.sD{display:flex}.mhi .fc.list ul{font-size:13px}}
 @media(max-width:1100px){.sA,.sC{left:12px}.sB,.sD{right:12px}.rail,.addr{display:none}}
 @media(max-width:760px){.stage{--fh:min(calc(100vh - var(--bar-h) - 130px),520px)}.sA,.sC,.sD{display:none}.sB{width:20vh;height:15vh;right:12px;top:auto;bottom:12px}}
 
@@ -287,7 +301,7 @@ footer{position:relative;z-index:3;background:var(--bg);padding-block:60px 24px;
   <div class="bar-in">
     <a href="#top" class="logo script">Smriti</a>
     <nav class="tabs-top" aria-label="Sections">
-      <a href="#gallery">Gallery</a><a href="#reel">Reel</a><a href="#comp">Comp card</a><a href="#ways">Work with me</a><a href="#partner">Partnerships</a><a href="#credits">Credits</a><a href="#kit">Media kit</a><a href="#" data-links>Links</a>
+      <a href="#gallery">Gallery</a><a href="#reel">Reel</a><a href="#comp">Comp card</a><a href="#resume">Film resume</a><a href="#ways">Work with me</a><a href="#partner">Partnerships</a><a href="#credits">Credits</a><a href="#kit">Media kit</a><a href="#" data-links>Links</a>
     </nav>
     <div class="em"><span id="barMail"></span><button type="button" id="barCopy">Copy</button></div>
     <a class="btn pink" href="#book">Contact</a>
@@ -304,6 +318,7 @@ footer{position:relative;z-index:3;background:var(--bg);padding-block:60px 24px;
       <a class="tile-m" href="#gallery"><span>Gallery</span></a>
       <a class="tile-m" href="#reel"><span>Showreel</span></a>
       <a class="tile-m" href="#comp"><span>Comp card</span></a>
+      <a class="tile-m" href="#resume"><span>Film resume</span></a>
       <a class="tile-m" href="#ways"><span>Work with me</span></a>
       <a class="tile-m" href="#partner"><span>Partnerships</span></a>
       <a class="tile-m" href="#credits"><span>Credits</span></a>
@@ -312,7 +327,7 @@ footer{position:relative;z-index:3;background:var(--bg);padding-block:60px 24px;
     <div class="addr">
       <div class="card"><b>Smriti Awasthi</b>Actress, model, dancer<br>and content creator.<br>Bookings open.</div>
       <a class="row" href="#book"><span>Join the list</span><span>+</span></a>
-      <a class="row" href="https://www.instagram.com/smritiawasthi/" target="_blank" rel="noopener"><span>@smritiawasthi</span></a>
+      <a class="row" href="https://www.instagram.com/smrit0pia/" target="_blank" rel="noopener"><span>@smrit0pia</span></a>
       <a class="row" href="https://www.instagram.com/smritimodels/" target="_blank" rel="noopener"><span>@smritimodels</span></a>
     </div>
     <div class="cards" id="cards"></div>
@@ -322,6 +337,8 @@ footer{position:relative;z-index:3;background:var(--bg);padding-block:60px 24px;
   </div>
 </div>
 
+<div class="mhi" id="mhi"></div>
+
 <!-- ======= GALLERY (front, live) ======= -->
 <section class="b" id="gallery" style="padding-top:clamp(60px,8vw,100px)">
   <div class="wrap">
@@ -329,7 +346,7 @@ footer{position:relative;z-index:3;background:var(--bg);padding-block:60px 24px;
       <div class="col"><span class="kicker">The gallery</span><h2 class="big">Fresh off the feed.</h2><p class="sub">Click any picture to see what it is.</p></div>
       <div class="col" style="align-items:flex-end;gap:10px">
         <span class="live" id="live"><i></i><span id="liveT">Sample tiles</span></span>
-        <div style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn" href="https://www.instagram.com/smritiawasthi/" target="_blank" rel="noopener">@smritiawasthi</a><a class="btn soft" href="https://www.instagram.com/smritimodels/" target="_blank" rel="noopener">@smritimodels</a></div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn" href="https://www.instagram.com/smrit0pia/" target="_blank" rel="noopener">@smrit0pia</a><a class="btn soft" href="https://www.instagram.com/smritimodels/" target="_blank" rel="noopener">@smritimodels</a></div>
       </div>
     </div>
     <div class="chips" id="gfilters" role="group" aria-label="Filter gallery" style="margin-bottom:18px"></div>
@@ -443,6 +460,11 @@ footer{position:relative;z-index:3;background:var(--bg);padding-block:60px 24px;
   </div>
 </section>
 
+<!-- ======= FILM RESUME ======= -->
+<section class="b" id="resume">
+  <div class="wrap center"><span class="kicker">Film resume</span><h2 class="big">My acting resume.</h2><p class="sub">Credits, training and skills on one page, for casting.</p><a class="btn pink" id="resumeBtn" href="#resume">View acting resume</a></div>
+</section>
+
 <!-- ======= KIT ======= -->
 <section class="b" id="kit">
   <div class="wrap"><div class="kit">
@@ -508,24 +530,56 @@ footer{position:relative;z-index:3;background:var(--bg);padding-block:60px 24px;
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script>
 /* ===================== EDIT ME ===================== */
-var CONFIG={email:'hello@smritiawasthi.com',reelVideo:''};
+var CONFIG={email:'smritisteam@gmail.com',reelVideo:''};
+// PHOTOS AND VIDEOS. Put the file in the repo (e.g. 'assets/dior.jpg') and type its path here.
+// Videos (.mp4, .webm, .mov) play muted on a loop. Empty ones show a pink placeholder.
+var MEDIA={
+  castMain:'',     // Slimbo scene, no audio
+  hinge:'',        // Hinge spec ad still
+  toyotaBts:'',    // behind the scenes video, Toyota USA campaign
+  dior:'',         // Dior shoot
+  taxi:'',         // green leather jacket catching a taxi
+  toyotaLook:'',   // Toyota commercial look
+  danceReel:'',    // dance reel
+  grwm:'',         // modeling sport shoot GRWM
+  wedding:'',      // holding the mic at CC's wedding
+  mystery:'',      // hosting a murder mystery
+  headshot:'',     // headshot
+  blackShot:'',    // serious black headshot
+  resume:''        // acting resume PDF, e.g. 'assets/acting-resume.pdf'
+};
 // Leave a link as '' until it exists. Empty ones show as "soon".
-var LINKS={instagram:'https://www.instagram.com/smritiawasthi/',models:'https://www.instagram.com/smritimodels/',imdb:'',linkedin:'',youtube:'',tiktok:''};
+var LINKS={instagram:'https://www.instagram.com/smrit0pia/',models:'https://www.instagram.com/smritimodels/',imdb:'',linkedin:'',youtube:'',tiktok:''};
 var AGENCY={name:'Agency name here',contact:'agent@example.com'};
 var COMP={height:'',bust:'',waist:'',hips:'',shoes:'',hair:'',eyes:'',dress:''};
 var SLIDES=[
- {w:'Cast',type:'clap',g:['#ffc2d9','#ff8fbd'],text:'Need a lead who carries a scene?',btn:'Cast me',cards:[
-   {s:'sA',k:'img',g:['#ffd0e1','#ff9cc3'],tag:'Film still'},{s:'sB',k:'note',h:'XX festival selections',p:'Short film, 2026',who:'Placeholder'},{s:'sC',k:'dark'},{s:'sD',k:'img',g:['#ffb3d0','#ec4d93'],tag:'Behind the scenes'}]},
- {w:'Shoot',type:'camera',g:['#ffd6c2','#ff9cc3'],text:'Planning a campaign that needs a face?',btn:'Book a shoot',cards:[
-   {s:'sA',k:'img',g:['#ffe3a8','#ffa6c9'],tag:'Editorial'},{s:'sB',k:'img',g:['#ffc2d9','#f06ba4'],tag:'Lookbook'},{s:'sC',k:'img',g:['#e9c8ff','#ff8fbd'],tag:'Runway'},{s:'sD',k:'note',h:'XXM views',p:'Campaign reach',who:'Placeholder'}]},
- {w:'Dance',type:'note',g:['#e9c8ff','#ff9cc3'],text:'Want movement that holds the room?',btn:'Hire me to dance',cards:[
-   {s:'sA',k:'note',h:'Kathak to contemporary',p:'Styles',who:''},{s:'sB',k:'img',g:['#ffc2d9','#ec4d93'],tag:'Stage'},{s:'sC',k:'img',g:['#ffd9b8','#ff8fbd'],tag:'Rehearsal'},{s:'sD',k:'dark'}]},
- {w:'Create',type:'phone',g:['#ffd0e1','#ff7eb0'],text:'Looking for content that feels real?',btn:'Make content together',cards:[
-   {s:'sA',k:'img',g:['#ffe27a','#ffa6c9'],tag:'GRWM'},{s:'sB',k:'note',h:'XX% avg. engagement',p:'Creator partnerships',who:'Placeholder'},{s:'sC',k:'img',g:['#ffc2d9','#f06ba4'],tag:'Brand reel'},{s:'sD',k:'img',g:['#ffd0e1','#ec4d93'],tag:'Day in my life'}]},
- {w:'Host',type:'mic',g:['#ffdcc8','#ff8fbd'],text:'Hosting an event or launch?',btn:'Book me to host',cards:[
-   {s:'sA',k:'img',g:['#ffc2d9','#ff8fbd'],tag:'Stage host'},{s:'sB',k:'img',g:['#ffe3a8','#ff9cc3'],tag:'Launch night'},{s:'sC',k:'note',h:'Live, on camera, on brand',p:'Events',who:''},{s:'sD',k:'img',g:['#e9c8ff','#ec4d93'],tag:'Panel'}]},
- {w:'Hello',type:'sparkle',g:['#fff0a8','#ff9cc3'],text:'Not sure yet? Say hello.',btn:'Start a project',cards:[
-   {s:'sA',k:'dark'},{s:'sB',k:'note',h:'Replies within a few days',p:'Bookings',who:''},{s:'sC',k:'img',g:['#ffd0e1','#ff8fbd'],tag:'Portrait'},{s:'sD',k:'img',g:['#ffc2d9','#ec4d93'],tag:'Close-up'}]}
+ {w:'Cast',type:'clap',m:'castMain',cap:'Slimbo scene',g:['#ffc2d9','#ff8fbd'],text:'Need a lead who carries a scene?',btn:'Cast me',cards:[
+   {s:'sA',k:'img',m:'hinge',g:['#ffd0e1','#ff9cc3'],tag:'Hinge spec ad'},
+   {s:'sB',k:'list',p:'Short films',h:'2026 selections',items:['Oak Cliff Film Festival','Summer League Film Festival','Texas Horror Cult','Cine Vista Oasis Film Awards','Athens International Art Film Festival','Reale Film Festival']},
+   {s:'sC',k:'social',p:'Instagram',links:[['@smrit0pia','https://www.instagram.com/smrit0pia/'],['@smritimodels','https://www.instagram.com/smritimodels/']]},
+   {s:'sD',k:'img',m:'toyotaBts',g:['#ffb3d0','#ec4d93'],tag:'Behind the scenes, Toyota USA'}]},
+ {w:'Shoot',type:'camera',m:'dior',cap:'Dior shoot',g:['#ffd6c2','#ff9cc3'],text:'Planning a campaign that needs a face?',btn:'Book a shoot',cards:[
+   {s:'sA',k:'img',m:'taxi',g:['#ffe3a8','#ffa6c9'],tag:'Editorial',href:'#gallery',cat:'Modeling'},
+   {s:'sB',k:'img',m:'toyotaLook',g:['#ffc2d9','#f06ba4'],tag:'Commercial, Toyota'},
+   {s:'sC',k:'img',g:['#e9c8ff','#ff8fbd'],tag:'Runway'},
+   {s:'sD',k:'list',p:'Campaign reach',h:'All commercial platforms',items:['7M followers','30M views']}]},
+ {w:'Dance',type:'note',m:'danceReel',cap:'Dance reel',g:['#e9c8ff','#ff9cc3'],text:'Want movement that holds the room?',btn:'Hire me to dance',cards:[
+   {s:'sA',k:'link',p:'Dance',h:'Reel and gallery',href:'#gallery',cat:'Dance'},
+   {s:'sB',k:'list',p:'Dance',h:'Styles',items:['Kathak','K-pop','Bollywood','Line dancing','Salsa','Ballroom','Bhangra']},
+   {s:'sC',k:'img',g:['#ffd9b8','#ff8fbd'],tag:'Rehearsal'}]},
+ {w:'Create',type:'phone',m:'grwm',cap:'Sport shoot GRWM',g:['#ffd0e1','#ff7eb0'],text:'Looking for content that feels real?',btn:'Make content together',cards:[
+   {s:'sA',k:'img',m:'grwm',g:['#ffe27a','#ffa6c9'],tag:'GRWM'},
+   {s:'sB',k:'list',p:'Creator',h:'Partnerships',items:['HEB','Toyota','LMNT','Safely','True TX BBQ','CowboyXCapital','Joe Leo Tex Mex','Bowl and Barrel','The Rustic','Sweet Dreams Media']},
+   {s:'sC',k:'img',g:['#ffc2d9','#f06ba4'],tag:'Brand reel'},
+   {s:'sD',k:'list',p:'Statistics',h:'Across all commercial platforms',items:['7M followers','30M views','+700 net followers in one day','Women: 64.8%','Men: 35.2%','Ages 18-34: 67%','10 countries']}]},
+ {w:'Host',type:'mic',m:'wedding',cap:"Hosting CC's wedding",g:['#ffdcc8','#ff8fbd'],text:'Hosting an event or launch?',btn:'Book me to host',cards:[
+   {s:'sB',k:'list',p:'Hosting',h:'Statistics of hosting',items:['25 Murder Mysteries','3 Birthdays','1 Wedding']},
+   {s:'sC',k:'note',h:'Live, on camera, on brand',p:'Events',who:''},
+   {s:'sD',k:'img',m:'mystery',g:['#e9c8ff','#ec4d93'],tag:'Murder mystery'}]},
+ {w:'Hello',type:'sparkle',m:'headshot',cap:'Headshot',g:['#fff0a8','#ff9cc3'],text:'Not sure yet? Say hello.',btn:'Start a project',cards:[
+   {s:'sB',k:'note',h:'Replies within a few days',p:'Bookings',who:''},
+   {s:'sC',k:'img',g:['#ffd0e1','#ff8fbd'],tag:'Portrait'},
+   {s:'sD',k:'img',m:'blackShot',g:['#3a2a33','#0d070a'],tag:'Headshot'}]}
 ];
 // Fallback tiles shown until live items exist. Live items live in the page database.
 var GALLERY=[
@@ -557,12 +611,20 @@ var CREDITS={
 
   /* ---- stage ---- */
   var N=SLIDES.length,cur=-1,frame=$('frame'),cards=$('cards');
-  frame.innerHTML=SLIDES.map(function(s,i){return '<div class="fs" style="background:linear-gradient(170deg,'+s.g[0]+','+s.g[1]+')"><div class="glow"></div><div class="word script">'+esc(s.w)+'</div><div class="cap">Photo or video here</div></div>'}).join('');
-  function cardHTML(c){if(c.k==='img')return '<div class="fc '+c.s+'"><div class="img" style="background:linear-gradient(160deg,'+c.g[0]+','+c.g[1]+')"></div><span class="tag">'+esc(c.tag)+'</span></div>';
-    if(c.k==='note')return '<div class="fc note '+c.s+'"><p>'+esc(c.p||'')+'</p><h4>'+esc(c.h)+'</h4><small>'+esc(c.who||'')+'&nbsp;</small></div>';
-    return '<div class="fc dark '+c.s+'"></div>'}
+  function media(k){var u=k&&MEDIA[k];if(!u)return '';return /\.(mp4|webm|mov)$/i.test(u)?'<video class="mf" src="'+esc(u)+'" muted autoplay loop playsinline></video>':'<img class="mf" src="'+esc(u)+'" alt="">'}
+  frame.innerHTML=SLIDES.map(function(s,i){var m=media(s.m);return '<div class="fs'+(m?' has':'')+'" style="background:linear-gradient(170deg,'+s.g[0]+','+s.g[1]+')">'+m+(m?'':'<div class="glow"></div>')+'<div class="word script">'+esc(s.w)+'</div>'+(m?'':'<div class="cap">'+esc(s.cap)+'</div>')+'</div>'}).join('');
+  function cardHTML(c){
+    var data=c.cat?' data-cat="'+esc(c.cat)+'"':'';
+    if(c.k==='img'){var tag=c.href?'a':'div';return '<'+tag+' class="fc '+c.s+(c.href?' go':'')+'"'+(c.href?' href="'+c.href+'"'+data:'')+'><div class="img" style="background:linear-gradient(160deg,'+c.g[0]+','+c.g[1]+')">'+media(c.m)+'</div><span class="tag">'+esc(c.tag)+'</span></'+tag+'>'}
+    if(c.k==='list')return '<div class="fc note list '+c.s+'"><p>'+esc(c.p)+'</p><h4>'+esc(c.h)+'</h4><ul>'+c.items.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul></div>';
+    if(c.k==='social')return '<div class="fc note go '+c.s+'"><p>'+esc(c.p)+'</p>'+c.links.map(function(l){return '<a class="ig" href="'+l[1]+'" target="_blank" rel="noopener">'+esc(l[0])+' &#8599;</a>'}).join('')+'</div>';
+    if(c.k==='link')return '<a class="fc note go '+c.s+'" href="'+c.href+'"'+data+'><p>'+esc(c.p)+'</p><h4>'+esc(c.h)+' &#8599;</h4></a>';
+    return '<div class="fc note '+c.s+'"><p>'+esc(c.p||'')+'</p><h4>'+esc(c.h)+'</h4><small>'+esc(c.who||'')+'&nbsp;</small></div>'}
+  // phones hide most of the side cards, so repeat the lists and links under the stage
+  $('mhi').innerHTML=SLIDES.map(function(s){return s.cards.filter(function(c){return c.k==='list'||c.k==='social'}).map(cardHTML).join('')}).join('');
   function show(i){if(i===cur)return;var prev=cur;cur=i;var s=SLIDES[i];
-    [].forEach.call(frame.children,function(f,k){f.classList.toggle('on',k===i)});
+    [].forEach.call(frame.children,function(f,k){f.classList.toggle('on',k===i);var v=f.querySelector('video');if(v){v.muted=true;if(k===i){var r=v.play();if(r&&r.catch)r.catch(function(){})}else v.pause()}});
+    window.__stageHasMedia=!!(s.m&&MEDIA[s.m]);
     $('ptext').textContent=s.text;$('pbtn').textContent='↗  '+s.btn;$('c1').textContent=('0'+(i+1)).slice(-2);$('c2').textContent=('0'+N).slice(-2);
     var old=[].slice.call(cards.children);old.forEach(function(o){o.classList.add('out');o.style.transform='translateY('+(prev<i?-18:18)+'px)'});
     setTimeout(function(){old.forEach(function(o){o.remove()})},450);
@@ -623,8 +685,11 @@ var CREDITS={
   $('ccRow').innerHTML=cg.slice(1).map(function(g){return '<div style="background:linear-gradient(160deg,'+g[0]+','+g[1]+')"></div>'}).join('');
   var ML=[['Height','height'],['Bust','bust'],['Waist','waist'],['Hips','hips'],['Dress','dress'],['Shoes','shoes'],['Hair','hair'],['Eyes','eyes']];
   $('meas').innerHTML=ML.map(function(m){return '<div><dt>'+m[0]+'</dt><dd>'+esc(COMP[m[1]]||'—')+'</dd></div>'}).join('');
-  $('ccContact').textContent=CONFIG.email+'  ·  @smritiawasthi  ·  @smritimodels';
+  $('ccContact').textContent=CONFIG.email+'  ·  @smrit0pia  ·  @smritimodels';
   var flip=$('flip');function doFlip(){flip.classList.toggle('back')}flip.onclick=doFlip;$('flipBtn').onclick=doFlip;
+
+  document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('[data-cat]');if(!a)return;[].forEach.call($('gfilters').children,function(b){if(b.textContent===a.getAttribute('data-cat'))b.click()})});
+  var rb=$('resumeBtn');if(MEDIA.resume){rb.href=MEDIA.resume;rb.target='_blank';rb.rel='noopener'}else{rb.setAttribute('aria-disabled','true');rb.textContent='Acting resume coming soon'}
 
   /* ---- form ---- */
   $('form').addEventListener('submit',function(e){e.preventDefault();var v=function(i){return $(i).value.trim()};var miss=['fn','fe','fm'].filter(function(i){return !v(i)});if(miss.length){$(miss[0]).focus();return}
@@ -766,7 +831,7 @@ var CREDITS={
   function frame(){var t=clock.getElapsedTime(),dt=Math.min(.05,t-lastT);lastT=t;var k=reduce?0:1;
     vel+=(scrollY-lastY)*.0008;lastY=scrollY;vel*=.9;tx+=(mx-tx)*.05;ty+=(my-ty)*.05;
     // stage charm: gentle swap (shrink, swap, ease back), small sway only
-    var sr=stg.getBoundingClientRect(),inStage=sr.bottom>0&&sr.top<innerHeight*.5;sc.g.visible=inStage;
+    var sr=stg.getBoundingClientRect(),inStage=sr.bottom>0&&sr.top<innerHeight*.5;sc.g.visible=inStage&&!window.__stageHasMedia;
     if(inStage){var want=window.__stageType;if(want&&want!==sc.type&&!sc.pending){sc.pending=want;sc.t=0;sc.phase='out'}
       if(sc.pending){sc.t+=dt/(sc.phase==='out'?.18:.5);if(sc.phase==='out'&&sc.t>=1){while(sc.g.children.length)sc.g.remove(sc.g.children[0]);sc.g.add(mk(sc.pending));sc.type=sc.pending;sc.phase='in';sc.t=0}
         if(sc.phase==='in'&&sc.t>=1){sc.pending=null;sc.t=1}}
