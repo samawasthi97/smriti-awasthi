@@ -34,7 +34,7 @@ var SLIDES=[
    {s:'sA',k:'img',m:'taxi',g:['#ffe3a8','#ffa6c9'],tag:'Editorial',href:'#gallery',cat:'Modeling'},
    {s:'sB',k:'img',m:'toyotaLook',g:['#ffc2d9','#f06ba4'],tag:'Commercial, Toyota'},
    {s:'sC',k:'img',g:['#e9c8ff','#ff8fbd'],tag:'Runway'},
-   {s:'sD',k:'list',p:'Campaign reach',h:'All commercial platforms',items:['7M followers','30M views']}]},
+   {s:'sD',k:'viz',v:'reach',p:'Campaign reach'}]},
  {w:'Dance',type:'note',m:'danceReel',cap:'Dance reel',g:['#e9c8ff','#ff9cc3'],text:'Want movement that holds the room?',btn:'Hire me to dance',cards:[
    {s:'sA',k:'link',p:'Dance',h:'Reel and gallery',href:'#gallery',cat:'Dance'},
    {s:'sB',k:'list',p:'Dance',h:'Styles',items:['Kathak','K-pop','Bollywood','Line dancing','Salsa','Ballroom','Bhangra']},
@@ -43,9 +43,9 @@ var SLIDES=[
    {s:'sA',k:'img',m:'grwm',g:['#ffe27a','#ffa6c9'],tag:'GRWM'},
    {s:'sB',k:'list',p:'Creator',h:'Partnerships',items:['HEB','Toyota','LMNT','Safely','True TX BBQ','CowboyXCapital','Joe Leo Tex Mex','Bowl and Barrel','The Rustic','Sweet Dreams Media']},
    {s:'sC',k:'img',g:['#ffc2d9','#f06ba4'],tag:'Brand reel'},
-   {s:'sD',k:'list',p:'Statistics',h:'Across all commercial platforms',items:['7M followers','30M views','+700 net followers in one day','Women: 64.8%','Men: 35.2%','Ages 18-34: 67%','10 countries']}]},
+   {s:'sD',k:'viz',v:'aud',p:'Audience'}]},
  {w:'Host',type:'mic',m:'wedding',cap:"Hosting CC's wedding",g:['#ffdcc8','#ff8fbd'],text:'Hosting an event or launch?',btn:'Book me to host',cards:[
-   {s:'sB',k:'list',p:'Hosting',h:'Statistics of hosting',items:['25 Murder Mysteries','3 Birthdays','1 Wedding']},
+   {s:'sB',k:'viz',v:'host',p:'Hosting'},
    {s:'sC',k:'note',h:'Live, on camera, on brand',p:'Events',who:''},
    {s:'sD',k:'img',m:'mystery',g:['#e9c8ff','#ec4d93'],tag:'Murder mystery'}]},
  {w:'Hello',type:'sparkle',m:'headshot',cap:'Headshot',g:['#fff0a8','#ff9cc3'],text:'Not sure yet? Say hello.',btn:'Start a project',cards:[
@@ -61,12 +61,8 @@ var GALLERY=[
  {title:'Sangeet set',cat:'Dance',caption:'Choreography',g:['#ffb0cd','#ec4d93']},{title:'Day in my life',cat:'Content',caption:'Creator vlog',g:['#ffc2d8','#ff7eb0']},
  {title:'Brand collab',cat:'Collabs',caption:'Paid partnership',g:['#ffd9a8','#ff8fbd']},{title:'GRWM',cat:'Content',caption:'Get ready with me',g:['#ffc9de','#ec4d93']}];
 var REEL_CH=[{f:0,n:'Acting',g:['#ff8fbd','#ec4d93']},{f:.25,n:'Modeling',g:['#ffd0a8','#ff8fbd']},{f:.5,n:'Dance',g:['#e0b9ff','#ff7eb0']},{f:.75,n:'Content',g:['#ffe27a','#ffa6c9']}];
-var STEPS=[['1','Brief','Day one','Send the idea, dates and where it will run.','Confirm fit and availability.'],['2','Quote and terms','Within a few days','Approve scope, usage and rates.','Send a clear written quote.'],['3','Prep','Before the shoot','Share references and wardrobe notes.','Learn lines, rehearse, approve looks.'],['4','Shoot','On the day','Direct the set.','Arrive prepared and on time.'],['5','Deliver','After wrap','Receive approvals and files.','Post or hand over as agreed.']];
-var STATS=[['7M','Followers, all platforms'],['30M','Views'],['67%','Audience aged 18 to 34'],['10','Countries reached']];
 var PARTS=['Fashion','Beauty','Jewellery','Lifestyle','Travel','Music'];
-var LOGOS=['HEB','Toyota','LMNT','Safely','True TX BBQ','CowboyXCapital','Joe Leo Tex Mex','Bowl and Barrel','The Rustic','Sweet Dreams Media'];
 var FESTIVALS=['Oak Cliff Film Festival','Summer League Film Festival','Texas Horror Cult','Cine Vista Oasis Film Awards','Athens International Art Film Festival','Reale Film Festival'];
-var WAYS=[['Book a shoot','Campaigns, lookbooks, brand films and runway. Usage and licensing are agreed up front.','Start a booking','Modeling shoot',['#ffb3d0','#ec4d93']],['Collaborate','Creator partnerships across Instagram and short video. I handle concept, shoot and posting.','Pitch a collab','Brand deal',['#ffe27a','#ff8fbd']],['Cast me','Self-tapes, audition requests and representation enquiries for film, series and theatre.','Send a casting call','Acting / casting',['#e9c8ff','#ff7eb0']]];
 var CREDITS={
  'Film and TV':{h:['Year','Title','Role','Production'],rows:[['2026','Feature film title','Supporting role','Production house'],['2025','Series title (S1)','Recurring','Network or platform'],['2025','Short film title','Lead','Studio'],['2024','Web series title','Guest','Platform']]},
  'Campaigns':{h:['Year','Campaign','Role','Brand'],rows:[['2026','Campaign title','Face of campaign','Lifestyle brand'],['2025','Beauty launch','Creator partner','Skincare label'],['2025','Festive collection','Model','Fashion label'],['2024','Product film','Lead','Consumer brand']]},
@@ -86,7 +82,11 @@ var CREDITS={
   var N=SLIDES.length,cur=-1,frame=$('frame'),cards=$('cards');
   function media(k){var u=k&&MEDIA[k];if(!u)return '';return /\.(mp4|webm|mov)$/i.test(u)?'<video class="mf" src="'+esc(u)+'" muted autoplay loop playsinline></video>':'<img class="mf" src="'+esc(u)+'" alt="">'}
   frame.innerHTML=SLIDES.map(function(s,i){var m=media(s.m);return '<div class="fs'+(m?' has':'')+'" style="background:linear-gradient(170deg,'+s.g[0]+','+s.g[1]+')">'+m+(m?'':'<div class="glow"></div>')+'<div class="word script">'+esc(s.w)+'</div>'+(m?'':'<div class="cap">'+esc(s.cap)+'</div>')+'</div>'}).join('');
+var VIZ={reach:'<div class="vb"><span class="bub" style="width:84px;height:84px">30M<small>views</small></span><span class="bub" style="width:56px;height:56px">7M<small>followers</small></span></div>',
+ aud:'<div class="mini"><i style="--v:64.8%"></i><span>64.8% women<br>35.2% men</span></div><div class="mini"><i style="--v:67%"></i><span>67% aged<br>18 to 34</span></div>',
+ host:'<div class="pic"><b>25</b> '+'\uD83D\uDD0D'.repeat(25)+'<br><b>3</b> '+'\uD83C\uDF82'.repeat(3)+' &nbsp;<b>1</b> \uD83D\uDC8D</div>'};
   function cardHTML(c){
+    if(c.k==='viz')return '<div class="fc note list viz '+c.s+'" aria-label="'+esc(c.p)+'"><p>'+esc(c.p)+'</p>'+VIZ[c.v]+'</div>';
     var data=c.cat?' data-cat="'+esc(c.cat)+'"':'';
     if(c.k==='img'){var tag=c.href?'a':'div';return '<'+tag+' class="fc '+c.s+(c.href?' go':'')+'"'+(c.href?' href="'+c.href+'"'+data:'')+'><div class="img" style="background:linear-gradient(160deg,'+c.g[0]+','+c.g[1]+')">'+media(c.m)+'</div><span class="tag">'+esc(c.tag)+'</span></'+tag+'>'}
     if(c.k==='list')return '<div class="fc note list '+c.s+'"><p>'+esc(c.p)+'</p><h4>'+esc(c.h)+'</h4><ul>'+c.items.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul></div>';
@@ -134,18 +134,14 @@ var CREDITS={
   if(location.hash==='#links')openLinks();addEventListener('hashchange',function(){if(location.hash==='#links')openLinks()});
 
   /* ---- logos / stats / parts ---- */
-  $('logos').innerHTML=LOGOS.map(function(l,i){return '<span style="'+['font-weight:700;letter-spacing:.2em;font-size:18px','font-family:var(--script);font-style:italic;font-weight:800;font-size:28px','font-weight:300;font-size:28px;letter-spacing:-.04em','font-weight:700;font-size:22px;letter-spacing:-.05em'][i%4]+'">'+esc(l)+'</span>'}).join('');
-  $('stats').innerHTML=STATS.map(function(s){return '<div class="stat"><b>'+esc(s[0])+'</b><span>'+esc(s[1])+'</span></div>'}).join('');
-  $('sstrip').innerHTML=STATS.map(function(s){return '<div class="ss"><b>'+esc(s[0])+'</b><span>'+esc(s[1])+'</span></div>'}).join('');
   $('fests').innerHTML=FESTIVALS.map(function(f){return '<li><span>2026</span>'+esc(f)+'</li>'}).join('');
   $('parts').innerHTML=PARTS.map(function(p){return '<span>'+esc(p)+'</span>'}).join('');
-  $('steps').innerHTML=STEPS.map(function(s){return '<div class="step"><div class="n">'+s[0]+'</div><span class="when">'+esc(s[2])+'</span><h3>'+esc(s[1])+'</h3><p><b>You:</b> '+esc(s[3])+'</p><p><b>Me:</b> '+esc(s[4])+'</p></div>'}).join('');
   $('repName').textContent=AGENCY.name;$('repMail').textContent=AGENCY.contact;
 
   /* ---- ways ---- */
-  var tb=$('tabs'),tp=$('tabpanel');
-  function setWay(i){[].forEach.call(tb.children,function(b,k){b.setAttribute('aria-selected',k===i)});var w=WAYS[i];tp.innerHTML='<div class="art" style="background:linear-gradient(150deg,'+w[4][0]+','+w[4][1]+')"></div><div><h3>'+esc(w[0])+'</h3><p>'+esc(w[1])+'</p><a class="btn pink" href="#book" data-pre="'+esc(w[3])+'">'+esc(w[2])+' &rarr;</a></div>'}
-  WAYS.forEach(function(w,i){var b=el('button',null,['Book me','Collaborate','Cast me'][i]);b.setAttribute('role','tab');b.onclick=function(){setWay(i)};tb.appendChild(b)});setWay(0);
+  var tabs=[].slice.call(document.querySelectorAll('.btabs button'));
+  function pick(i){tabs.forEach(function(b,k){b.setAttribute('aria-selected',k===i);b.tabIndex=k===i?0:-1;$('bp'+k).hidden=k!==i})}
+  tabs.forEach(function(b,i){b.onclick=function(){pick(i)};b.onkeydown=function(e){var d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(d){var n=(i+d+tabs.length)%tabs.length;pick(n);tabs[n].focus();e.stopPropagation()}}});pick(0);
 
   /* ---- credits ---- */
   var ct=$('ctabs'),cr=$('creds'),ckeys=Object.keys(CREDITS);
@@ -333,7 +329,10 @@ function init3D(){
 (function(){
   if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
   var io=new IntersectionObserver(function(es){es.forEach(function(e){var el=e.target,c=el.__cu;
-    if(e.intersectionRatio>=.5&&!c.on){c.on=true;var id=++c.id,s=performance.now();el.classList.add('cu-run');(function step(t){if(id!==c.id)return;var p=Math.max(0,Math.min(1,(t-s)/1600));el.textContent=p<1?Math.round(c.v*(1-Math.pow(1-p,3)))+c.u:c.v+c.u;if(p<1)requestAnimationFrame(step);else el.classList.remove('cu-run')})(s)}
-    else if(!e.isIntersecting){c.on=false;c.id++;el.classList.remove('cu-run');el.textContent=c.v+c.u}})},{threshold:[0,.5]});
-  [].forEach.call(document.querySelectorAll('.stat b,.ss b'),function(el){var m=el.textContent.match(/^(\d+)(\D*)$/);if(!m)return;el.__cu={v:+m[1],u:m[2],id:0,on:false};el.setAttribute('aria-label',el.textContent);io.observe(el)});
+    if(e.intersectionRatio>=.5&&!c.on){c.on=true;var id=++c.id,s=performance.now();el.classList.add('cu-run');(function step(t){if(id!==c.id)return;var p=Math.max(0,Math.min(1,(t-s)/1600));el.textContent=c.f+(p<1?(c.v*(1-Math.pow(1-p,3))).toFixed(c.d):c.v)+c.u;if(p<1)requestAnimationFrame(step);else el.classList.remove('cu-run')})(s)}
+    else if(!e.isIntersecting){c.on=false;c.id++;el.classList.remove('cu-run');el.textContent=c.f+c.v+c.u}})},{threshold:[0,.5]});
+  [].forEach.call(document.querySelectorAll('.cn'),function(el){var m=el.textContent.match(/^(\+?)(\d+(?:\.\d)?)(\D*)$/);if(!m)return;el.__cu={f:m[1],v:+m[2],d:m[2].indexOf('.')<0?0:1,u:m[3],id:0,on:false};el.setAttribute('aria-label',el.textContent);io.observe(el)});
 })();
+
+/* if a brand's logo cannot load, show its name */
+[].forEach.call(document.querySelectorAll('.logos img'),function(i){function f(){var t=document.createElement('span');t.textContent=i.alt;i.parentNode.className='';i.replaceWith(t)}if(i.complete&&!i.naturalWidth&&i.getAttribute('loading')!=='lazy')f();else i.addEventListener('error',f)});
