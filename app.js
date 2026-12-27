@@ -49,7 +49,7 @@ var SLIDES=[
    {s:'sC',k:'note',h:'Live, on camera, on brand',p:'Events',who:''},
    {s:'sD',k:'img',m:'mystery',g:['#e9c8ff','#ec4d93'],tag:'Murder mystery'}]},
  {w:'Hello',type:'sparkle',m:'headshot',cap:'Headshot',g:['#fff0a8','#ff9cc3'],text:'Not sure yet? Say hello.',btn:'Start a project',cards:[
-   {s:'sB',k:'note',h:'Replies within a few days',p:'Bookings',who:''},
+   {s:'sB',k:'note',h:'Replies within 24 hours',p:'Bookings',who:''},
    {s:'sC',k:'img',g:['#ffd0e1','#ff8fbd'],tag:'Portrait'},
    {s:'sD',k:'img',m:'blackShot',g:['#3a2a33','#0d070a'],tag:'Headshot'}]}
 ];
