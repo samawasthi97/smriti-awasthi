@@ -1,3 +1,6 @@
+/* keep layout spacing equal to the real header height */
+(function(){var b=document.querySelector('.bar');function f(){document.documentElement.style.setProperty('--bar-h',b.offsetHeight+'px')}f();addEventListener('resize',f);if(document.fonts)document.fonts.ready.then(f)})();
+
 /* ===================== EDIT ME ===================== */
 var CONFIG={email:'smritisteam@gmail.com',reelVideo:''};
 // PHOTOS AND VIDEOS. Put the file in the repo (e.g. 'assets/dior.jpg') and type its path here.
@@ -278,7 +281,7 @@ function init3D(){
       var ln=new T.Mesh(new T.BoxGeometry(1.5,.06,.1),mat(DEEP));ln.position.set(0,-.35,.35);g.add(ln)}
     if(type==='mic'){var h=new T.Mesh(new T.SphereGeometry(.7,40,30),mat(PINK));h.position.y=.55;g.add(h);var gr2=new T.Mesh(new T.TorusGeometry(.7,.09,16,48),mat(CREAM));gr2.position.y=.55;gr2.rotation.x=Math.PI/2;g.add(gr2);var st=new T.Mesh(new T.CylinderGeometry(.3,.4,1.7,32),mat(CREAM));st.position.y=-.6;g.add(st);var cap=new T.Mesh(new T.SphereGeometry(.4,24,16),mat(CREAM));cap.position.y=-1.45;g.add(cap)}
     if(type==='note'){var hd=new T.Mesh(new T.SphereGeometry(.55,32,24),mat(DEEP));hd.scale.set(1.15,.85,.8);hd.position.set(-.4,-.8,0);g.add(hd);var sm=new T.Mesh(new T.CylinderGeometry(.13,.13,2.1,16),mat(DEEP));sm.position.set(.12,.3,0);g.add(sm);var fs=new T.Shape();fs.moveTo(0,0);fs.bezierCurveTo(.8,-.1,1.1,-.6,.9,-1.1);fs.bezierCurveTo(.8,-.6,.4,-.5,0,-.55);fs.closePath();var fl2=new T.Mesh(puff(fs,.08,.1,.08),mat(DEEP));fl2.position.set(.55,1.1,0);g.add(fl2)}
-    if(type==='phone'){g.add(new T.Mesh(puff(rr(1.5,2.6,.3),.3,.2,.16),mat(INK)));var sc2=new T.Mesh(puff(rr(1.25,2.3,.22),.06,.04,.04),mat(0xffb3d0,{roughness:.3}));sc2.position.z=.28;g.add(sc2);var pl=new T.Mesh(puff(tri(),.06,.06,.05),mat(0xffffff));pl.position.z=.42;g.add(pl)}
+    if(type==='phone'){g.add(new T.Mesh(puff(rr(1.5,2.6,.3),.3,.2,.16),mat(INK)));var sc2=new T.Mesh(puff(rr(1.25,2.3,.22),.06,.04,.04),mat(0xffb3d0,{roughness:.3}));sc2.position.z=.4;g.add(sc2);var pl=new T.Mesh(puff(tri(),.06,.06,.05),mat(0xffffff));pl.position.z=.58;g.add(pl)}
     return g}
 
   var sc={g:new T.Group(),type:null,pending:null,t:1,phase:'in',bounce:0};scene.add(sc.g);
@@ -308,7 +311,7 @@ function init3D(){
         if(sc.phase==='in'&&sc.t>=1){sc.pending=null;sc.t=1}}
       var s=1;if(sc.pending){s=sc.phase==='out'?Math.max(0,1-easeOut(Math.min(1,sc.t))):easeOut(Math.min(1,sc.t))}
       sc.bounce=Math.max(0,sc.bounce-dt*2);s*=1+Math.sin(sc.bounce*Math.PI)*.15;
-      var f=fr.getBoundingClientRect(),p=W(f.left+f.width/2,f.top+f.height*.44),base=(f.height*.3*u0())/2.4;
+      var f=fr.getBoundingClientRect(),p=W(f.left+f.width/2,f.top+f.height*.44),base=(f.height*(small?.26:.3)*u0())/2.4;
       sc.g.position.set(p[0],p[1],1);sc.g.scale.setScalar(base*s);
       sc.g.rotation.y=(.35+Math.sin(t*.6)*.25)*k+tx*.25;sc.g.rotation.x=ty*.15;sc.g.rotation.z=Math.sin(t*.5)*.04*k}
     function u0(){return FOVH/innerHeight}
