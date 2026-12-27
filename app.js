@@ -84,7 +84,7 @@ var CREDITS={
   frame.innerHTML=SLIDES.map(function(s,i){var m=media(s.m);return '<div class="fs'+(m?' has':'')+'" style="background:linear-gradient(170deg,'+s.g[0]+','+s.g[1]+')">'+m+(m?'':'<div class="glow"></div>')+'<div class="word script">'+esc(s.w)+'</div>'+(m?'':'<div class="cap">'+esc(s.cap)+'</div>')+'</div>'}).join('');
 var VIZ={reach:'<div class="vb"><span class="bub" style="width:84px;height:84px">30M<small>views</small></span><span class="bub" style="width:56px;height:56px">7M<small>followers</small></span></div>',
  aud:'<div class="mini"><i style="--v:64.8%"></i><span>64.8% women<br>35.2% men</span></div><div class="mini"><i style="--v:67%"></i><span>67% aged<br>18 to 34</span></div>',
- host:'<div class="pic"><b>25</b> '+'\uD83D\uDD0D'.repeat(25)+'<br><b>3</b> '+'\uD83C\uDF82'.repeat(3)+' &nbsp;<b>1</b> \uD83D\uDC8D</div>'};
+ host:'<div class="pic"><b>50</b> \uD83D\uDD0D murder mysteries<br><b>12</b> \uD83C\uDF82 birthdays<br><b>10</b> \uD83D\uDC8D weddings<br>\uD83C\uDF99\uFE0F Radio show host</div>'};
   function cardHTML(c){
     if(c.k==='viz')return '<div class="fc note list viz '+c.s+'" aria-label="'+esc(c.p)+'"><p>'+esc(c.p)+'</p>'+VIZ[c.v]+'</div>';
     var data=c.cat?' data-cat="'+esc(c.cat)+'"':'';
