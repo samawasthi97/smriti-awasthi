@@ -334,5 +334,16 @@ function init3D(){
   [].forEach.call(document.querySelectorAll('.cn'),function(el){var m=el.textContent.match(/^(\+?)(\d+(?:\.\d)?)(\D*)$/);if(!m)return;el.__cu={f:m[1],v:+m[2],d:m[2].indexOf('.')<0?0:1,u:m[3],id:0,on:false};el.setAttribute('aria-label',el.textContent);io.observe(el)});
 })();
 
+/* brand logos: two rows drifting in opposite directions */
+(function(){var g=document.getElementById('logos');
+if(!g||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+var li=[].slice.call(g.children),half=Math.ceil(li.length/2),box=document.createElement('div');box.className='lrows';
+[li.slice(0,half),li.slice(half)].forEach(function(set,r){
+ var ul=document.createElement('ul');ul.className='logos ltrack'+(r?' rev':'');
+ /* 3 copies fill a wide screen; 6 makes the two halves of the loop match */
+ for(var c=0;c<6;c++)set.forEach(function(x){var n=c?x.cloneNode(true):x,i=n.querySelector('img');if(c)n.setAttribute('aria-hidden','true');if(i)i.loading='eager';ul.appendChild(n)});
+ var row=document.createElement('div');row.className='lrow';row.appendChild(ul);box.appendChild(row)});
+g.replaceWith(box)})();
+
 /* if a brand's logo cannot load, show its name */
 [].forEach.call(document.querySelectorAll('.logos img'),function(i){function f(){var t=document.createElement('span');t.textContent=i.alt;i.parentNode.className='';i.replaceWith(t)}if(i.complete&&!i.naturalWidth&&i.getAttribute('loading')!=='lazy')f();else i.addEventListener('error',f)});
