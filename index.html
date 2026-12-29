@@ -148,9 +148,7 @@ h1.big em,h2.big em{font-style:normal;color:var(--pink-deep)}
 .live i{width:8px;height:8px;border-radius:50%;background:#bbb}
 .live.on i{background:#3ecf7a}
 .rail2{overflow:hidden;margin-block:12px;margin-inline:calc(50% - 50vw);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
-.track{display:flex;gap:14px;width:max-content;animation:gslide 60s linear infinite}
-.rail2.rev .track{animation-direction:reverse;animation-duration:70s}
-.rail2:hover .track,#grails.hold .track{animation-play-state:paused}
+.track{display:flex;gap:14px;width:max-content;will-change:transform}
 @keyframes gslide{to{transform:translateX(-50%)}}
 .gt{position:relative;flex:none;width:200px;height:300px;border:0;padding:0;border-radius:22px;overflow:hidden;cursor:pointer;background-size:cover;background-position:center;text-align:left;color:#fff}
 .gt.sq{width:260px;height:260px;align-self:center}
@@ -487,9 +485,12 @@ footer{position:relative;z-index:3;background:var(--bg);padding-block:60px 24px;
 }
 @media(prefers-reduced-motion:reduce){.road::before,.map .hub{animation:none}}
 .onair{display:flex;gap:10px;align-items:center}
-.onair em{font-style:normal;font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;background:#e5254b;color:#fff;border-radius:8px;padding:6px 10px;animation:onair 1.6s ease-in-out infinite}
-@keyframes onair{50%{box-shadow:0 0 18px 4px rgba(229,37,75,.65)}}
-@media(prefers-reduced-motion:reduce){.onair em{animation:none}}
+.onair em{font-style:normal;font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;background:#e5254b;color:#fff;border-radius:8px;padding:6px 10px;position:relative}
+.onair em::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:0 0 18px 4px rgba(229,37,75,.65);opacity:0;pointer-events:none;animation:onair 1.6s ease-in-out infinite}
+@keyframes onair{50%{opacity:1}}
+@media(prefers-reduced-motion:reduce){.onair em::after{animation:none}}
+.road::before{will-change:transform}
+.zz,.zz::before,.zz *,.zz *::after{animation-play-state:paused!important}
 
 /* the 3D object is the button: deeper backdrop behind it, and the flat button steps aside */
 .fs .glow{width:96%;background:radial-gradient(circle,rgba(110,10,62,.3),rgba(110,10,62,.12) 45%,rgba(110,10,62,0) 70%)}
@@ -781,6 +782,6 @@ footer{padding-block:32px 20px;border-top:0}
   </div>
 </div>
 
-<script src="app.js?v=9" defer></script>
+<script src="app.js?v=10" defer></script>
 </body>
 </html>

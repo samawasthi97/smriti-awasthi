@@ -37,6 +37,14 @@ with zipfile.ZipFile(sys.argv[1]) as z:
             continue  # cross-posted: keep it under the modeling profile
         posts[code] = {'code': code, 'type': p['type'], 'acct': p['acct'], 't': p['t'], 'cat': cat,
                        'cap': cap.strip(), 'views': views if n > 30000 else ''}
+# small copies for the gallery cards (232x290 css px at 2x screens)
+(out / 's').mkdir(exist_ok=True)
+for f in out.glob('*.jpg'):
+    t = out / 's' / f.name
+    if not t.exists() or t.stat().st_mtime < f.stat().st_mtime:
+        im = Image.open(f).convert('RGB')
+        k = min(1, max(520 / im.width, 600 / im.height))
+        im.resize((round(im.width * k), round(im.height * k)), Image.LANCZOS).save(t, quality=80, optimize=True, progressive=True)
 rows = sorted(posts.values(), key=lambda p: -p['t'])
 index.write_text(json.dumps(rows, separators=(',', ':')))
 print(len(rows), 'posts in gallery')
