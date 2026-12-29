@@ -292,7 +292,7 @@ function init3D(){
       M(g,puff(rr(2.5,.38,.08),.36,.07,.05),mat(INK),0,.68);stripes(g,-.97,.68,.26);
       var arm=new T.Group();arm.position.set(-1.28,.95,0);g.add(arm);M(arm,puff(rr(2.56,.38,.08),.36,.07,.05),mat(HOT),1.28,.21);stripes(arm,.31,.21,.26);arm.rotation.z=.2;
       if(cta){label(g,2.3,.62,['CAST ME \u2197'],0,-.17,.29);label(g,2.2,.26,['SCENE 1  \u00b7  TAKE 1'],0,-.82,.29,'#ff9cc6')}
-      act=function(h,t){var shut=t>0&&t<.75;var want=shut?0:(h?.42:.2);arm.rotation.z+=(want-arm.rotation.z)*(shut?.55:.14)}}
+      act=function(h,t){var shut=t>0&&t<.75;var want=shut?0:(h?.3:.2);arm.rotation.z+=(want-arm.rotation.z)*(shut?.55:.14)}}
     if(type==='camera'){M(g,puff(rr(.9,.4,.1),.34,.08,.06),mat(INK),-.55,1.08);M(g,puff(rr(.5,.2,.08),.3,.06,.05),mat(BUTTER),.75,1.04);
       M(g,puff(rr(2.7,1.95,.3),.5,.14,.1),mat(HOT),0,-.05);
       M(g,puff(circ(.6),.16,.07,.06),mat(CREAM),0,.3,.43,true);M(g,puff(circ(.42),.14,.06,.05),mat(INK),0,.3,.55,true);
@@ -371,12 +371,12 @@ function init3D(){
         if(sc.phase==='in'&&sc.t>=1){sc.pending=null;sc.t=1}}
       var s=1;if(sc.pending){s=sc.phase==='out'?Math.max(0,1-easeOut(Math.min(1,sc.t))):easeOut(Math.min(1,sc.t))}
       sc.bounce=Math.max(0,sc.bounce-dt*2);s*=1+Math.sin(sc.bounce*Math.PI)*.12;sc.h=(sc.h||0)+((hover?1:0)-(sc.h||0))*.18;s*=1+sc.h*.07;
-      var f=fr.getBoundingClientRect(),u=u0(),unit=Math.min(f.height*(small?.34:.35)/2.5,f.width*.74/3),p=W(f.left+f.width/2,f.top+f.height*(small?.52:.46));
+      var f=fr.getBoundingClientRect(),u=u0(),unit=Math.min(f.height*(small?.34:.35)/2.5,f.width*.74/3),p=W(f.left+f.width/2,f.top+f.height*(small?.52:.49));
       sc.g.position.set(p[0],p[1],1);sc.g.scale.setScalar(unit*u*s);
       sc.g.rotation.y=(.1+Math.sin(t*.7)*.14*(1-sc.h))*k+tx*.22;sc.g.rotation.x=ty*.14;sc.g.rotation.z=Math.sin(t*.9)*.025*k;
       var ch=sc.g.children[0];if(ch&&ch.userData.act)ch.userData.act(hover,t-tapAt,reduce?0:t);
       live=sc.g.visible&&!!ch;
-      if(live){var b=stage.getBoundingClientRect(),hw=unit*3.1,hh=unit*3.3;hit.style.cssText='left:'+(f.left-b.left+f.width/2-hw/2)+'px;top:'+(f.top-b.top+f.height*(small?.52:.46)-hh/2)+'px;width:'+hw+'px;height:'+hh+'px';
+      if(live){var b=stage.getBoundingClientRect(),hw=unit*3.1,hh=unit*3.3;hit.style.cssText='left:'+(f.left-b.left+f.width/2-hw/2)+'px;top:'+(f.top-b.top+f.height*(small?.52:.49)-hh/2)+'px;width:'+hw+'px;height:'+hh+'px';
         var name=pbtn.textContent.replace(/^\W+/,'');if(hit.getAttribute('aria-label')!==name)hit.setAttribute('aria-label',name)}}
     hit.hidden=!live;stage.classList.toggle('has-charm',live);if(!live)hover=false;
     function u0(){return FOVH/innerHeight}
