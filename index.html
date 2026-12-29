@@ -315,7 +315,7 @@ footer{position:relative;z-index:3;background:var(--bg);padding-block:60px 24px;
 .lk .off{opacity:.5;border-style:dashed}
 .lk .pri{background:var(--ink);color:#fff}
 .lk .x{align-self:flex-end;background:#fff;border:1px solid var(--line);border-radius:99px;padding:8px 16px;font:500 14px var(--ui);cursor:pointer}
-@media(prefers-reduced-motion:reduce){.track{animation:none}.rail2{overflow-x:auto;margin-inline:0}html{scroll-behavior:auto}.flip .in,.gt .info,.pl,.fc{transition:none}}
+@media(prefers-reduced-motion:reduce){.ig{transition:none}.track{animation:none}.rail2{overflow-x:auto;margin-inline:0}html{scroll-behavior:auto}.flip .in,.gt .info,.pl,.fc{transition:none}}
 
 [hidden]{display:none!important}
 .mname{display:none}
@@ -521,6 +521,23 @@ section.b{padding-block:clamp(30px,3.6vw,52px)}
 section.b.hero2{padding-top:8px;background:linear-gradient(180deg,var(--bg) 0%,#ffdde9 45%,var(--bg) 100%)}
 footer{padding-block:32px 20px;border-top:0}
 .bigword{margin-top:16px}
+
+.bt{display:flex;flex-direction:column;align-items:center;gap:10px;margin-top:22px}
+.bt h2{margin:0;font-size:clamp(26px,3.6vw,46px);font-weight:500;letter-spacing:-.04em;line-height:1.08;text-wrap:balance;text-align:center}
+
+.ig{flex:none;width:232px;display:flex;flex-direction:column;background:#fff;color:var(--ink);border:1px solid rgba(42,10,27,.1);border-radius:22px;overflow:hidden;text-align:left;text-decoration:none;box-shadow:0 6px 18px rgba(181,23,95,.08);transition:transform .2s ease}
+.ig:hover{transform:translateY(-3px)}
+.ig svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.ig-h{display:flex;align-items:center;gap:9px;padding:10px 12px;font-size:13px}
+.ig-h i{margin-left:auto;font-style:normal;letter-spacing:1px}
+.ig-av{width:30px;height:30px;border-radius:50%;background:center/cover #ffd3e4;border:2px solid #fff;box-shadow:0 0 0 2px #e8317f}
+.ig-ph{position:relative;display:block;aspect-ratio:4/5;background:center/cover #ffe3ee}
+.ig-ph svg{position:absolute;top:10px;right:10px;fill:#fff;stroke:#fff;filter:drop-shadow(0 1px 3px rgba(0,0,0,.4))}
+.ig-act{display:flex;gap:14px;padding:10px 12px 6px}
+.ig-act svg:last-child{margin-left:auto}
+.ig-c{display:block;height:58px;overflow-y:auto;margin:0 12px;font-size:13px;line-height:1.45;white-space:pre-line;overflow-wrap:anywhere;scrollbar-width:thin}
+.ig-v{position:absolute;left:10px;bottom:10px;padding:4px 10px;border-radius:99px;background:rgba(20,4,12,.72);color:#fff;font-size:12px;font-weight:600}
+.ig small{padding:8px 12px 12px;font-size:11px;opacity:.6}
 </style>
 </head>
 <body>
@@ -574,7 +591,7 @@ footer{padding-block:32px 20px;border-top:0}
 <section class="b" id="gallery">
   <div class="wrap">
     <div class="fh">
-      <div class="col"><span class="kicker">The gallery</span><h2 class="big">Fresh off the feed.</h2><p class="sub">Click any picture to see what it is.</p></div>
+      <div class="col"><span class="kicker">The gallery</span><h2 class="big">Fresh off the feed.</h2><p class="sub" id="gsub">Click any picture to see what it is.</p></div>
       <div class="col" style="align-items:flex-end;gap:10px">
         <span class="live" id="live"><i></i><span id="liveT">Sample tiles</span></span>
         <div style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn" href="https://www.instagram.com/smrit0pia/" target="_blank" rel="noopener">@smrit0pia</a><a class="btn soft" href="https://www.instagram.com/smritimodels/" target="_blank" rel="noopener">@smritimodels</a></div>
@@ -601,7 +618,7 @@ footer{padding-block:32px 20px;border-top:0}
     <h1 class="big"><span class="vh">Smriti Awasthi, actress, model, dancer and creator. </span>Made for the <em>spotlight</em></h1>
     <p class="sub">I'm an actress, model, dancer and creator. Book me for anything with a camera on it.</p>
     <div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:center"><a class="btn pink" href="#book">Book me</a><a class="btn line" href="#reel">Watch the reel</a></div>
-    <p class="sub" style="margin-top:30px;font-size:15px">Brands, labels and studios I've worked with</p>
+    <div class="bt"><span class="kicker">Brand partnerships</span><h2>Brands, labels and studios I've worked with</h2></div>
     <ul class="logos" id="logos"><li class=""><img src="https://upload.wikimedia.org/wikipedia/commons/b/b1/HEB_logo.svg" alt="H-E-B" loading="lazy" decoding="async" referrerpolicy="no-referrer"></li><li class=""><img src="https://upload.wikimedia.org/wikipedia/commons/e/ee/Toyota_logo_%28Red%29.svg" alt="Toyota" loading="lazy" decoding="async" referrerpolicy="no-referrer"></li><li class=""><img src="logos/lmnt.svg" alt="LMNT" loading="lazy" decoding="async" referrerpolicy="no-referrer"></li><li class=""><img src="logos/safely.svg" alt="Safely" loading="lazy" decoding="async" referrerpolicy="no-referrer"></li><li class=""><img src="https://www.therustic.com/media/v1/583/2024/06/The-Rustic-Logo.svg" alt="The Rustic" loading="lazy" decoding="async" referrerpolicy="no-referrer"></li><li class="dk"><img src="https://www.bowlandbarrel.com/wp-content/themes/bowlandbarrel/images/bnb_logo.svg" alt="Bowl and Barrel" loading="lazy" decoding="async" referrerpolicy="no-referrer"></li><li class=""><img src="https://joeleotexmex.com/wp-content/uploads/2021/03/Joe_Leo_Logo_Color_300.png" alt="Joe Leo Fine Tex Mex" loading="lazy" decoding="async" referrerpolicy="no-referrer"></li><li class="dk"><img src="https://www.sweetdreams-media.com/sdm_logo_text_white.png" alt="Sweet Dreams Media" loading="lazy" decoding="async" referrerpolicy="no-referrer"></li><li class="tt"><span>True Texas BBQ</span></li><li class="cx"><span>CowBoy X Capital</span></li></ul>
     
   </div>
@@ -764,6 +781,6 @@ footer{padding-block:32px 20px;border-top:0}
   </div>
 </div>
 
-<script src="app.js?v=8" defer></script>
+<script src="app.js?v=9" defer></script>
 </body>
 </html>
