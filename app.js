@@ -25,41 +25,41 @@ var LINKS={instagram:'https://www.instagram.com/smrit0pia/',models:'https://www.
 var AGENCY={name:'Agency name here',contact:'agent@example.com'};
 var COMP={height:'',bust:'',waist:'',hips:'',shoes:'',hair:'',eyes:'',dress:''};
 var SLIDES=[
- {w:'Cast',type:'clap',m:'castMain',cap:'Slimbo scene',g:['#ffc2d9','#ff8fbd'],text:'Need a lead who carries a scene?',btn:'Cast me',cards:[
-   {s:'sA',k:'img',m:'hinge',g:['#ffd0e1','#ff9cc3'],tag:'Hinge spec ad'},
-   {s:'sB',k:'list',p:'Short films',h:'2026 selections',items:['Oak Cliff Film Festival','Summer League Film Festival','Texas Horror Cult','Cine Vista Oasis Film Awards','Athens International Art Film Festival','Reale Film Festival']},
+ {w:'Cast',type:'clap',m:'castMain',cap:'Slimbo Scene',g:['#ffc2d9','#ff8fbd'],text:'Need a lead who carries a scene?',btn:'Cast Me',cards:[
+   {s:'sA',k:'img',m:'hinge',g:['#ffd0e1','#ff9cc3'],tag:'Hinge Spec Ad'},
+   {s:'sB',k:'list',p:'Short Films',h:'2026 Selections',items:['Oak Cliff Film Festival','Summer League Film Festival','Texas Horror Cult','Cine Vista Oasis Film Awards','Athens International Art Film Festival','Reale Film Festival']},
    {s:'sC',k:'social',p:'Instagram',links:[['@smrit0pia','https://www.instagram.com/smrit0pia/'],['@smritimodels','https://www.instagram.com/smritimodels/']]},
-   {s:'sD',k:'img',m:'toyotaBts',g:['#ffb3d0','#ec4d93'],tag:'Behind the scenes, Toyota USA'}]},
- {w:'Shoot',type:'camera',m:'dior',cap:'Dior shoot',g:['#ffd6c2','#ff9cc3'],text:'Planning a campaign that needs a face?',btn:'Book a shoot',cards:[
+   {s:'sD',k:'img',m:'toyotaBts',g:['#ffb3d0','#ec4d93'],tag:'Behind the Scenes, Toyota USA'}]},
+ {w:'Shoot',type:'camera',m:'dior',cap:'Dior Shoot',g:['#ffd6c2','#ff9cc3'],text:'Planning a campaign that needs a face?',btn:'Book a Shoot',cards:[
    {s:'sA',k:'img',m:'taxi',g:['#ffe3a8','#ffa6c9'],tag:'Editorial',href:'#gallery',cat:'Modeling'},
    {s:'sB',k:'img',m:'toyotaLook',g:['#ffc2d9','#f06ba4'],tag:'Commercial, Toyota'},
    {s:'sC',k:'img',g:['#e9c8ff','#ff8fbd'],tag:'Runway'},
    {s:'sD',k:'viz',v:'reach',p:'Campaign reach'}]},
- {w:'Dance',type:'note',m:'danceReel',cap:'Dance reel',g:['#e9c8ff','#ff9cc3'],text:'Want movement that holds the room?',btn:'Hire me to dance',cards:[
-   {s:'sA',k:'link',p:'Dance',h:'Reel and gallery',href:'#gallery',cat:'Dance'},
-   {s:'sB',k:'list',p:'Dance',h:'Styles',items:['Kathak','K-pop','Bollywood','Line dancing','Salsa','Ballroom','Bhangra']},
+ {w:'Dance',type:'note',m:'danceReel',cap:'Dance Reel',g:['#e9c8ff','#ff9cc3'],text:'Want movement that holds the room?',btn:'Hire Me to Dance',cards:[
+   {s:'sA',k:'link',p:'Dance',h:'Reel and Gallery',href:'#gallery',cat:'Dance'},
+   {s:'sB',k:'list',p:'Dance',h:'Styles',items:['Kathak','K-pop','Bollywood','Line Dancing','Salsa','Ballroom','Bhangra']},
    {s:'sC',k:'img',g:['#ffd9b8','#ff8fbd'],tag:'Rehearsal'}]},
- {w:'Create',type:'phone',m:'grwm',cap:'Sport shoot GRWM',g:['#ffd0e1','#ff7eb0'],text:'Looking for content that feels real?',btn:'Make content together',cards:[
+ {w:'Create',type:'phone',m:'grwm',cap:'Sport Shoot GRWM',g:['#ffd0e1','#ff7eb0'],text:'Looking for content that feels real?',btn:'Make Content Together',cards:[
    {s:'sA',k:'img',m:'grwm',g:['#ffe27a','#ffa6c9'],tag:'GRWM'},
-   {s:'sB',k:'list',p:'Creator',h:'Partnerships',items:['HEB','Toyota','LMNT','Safely','True TX BBQ','CowboyXCapital','Joe Leo Tex Mex','Bowl and Barrel','The Rustic','Sweet Dreams Media']},
-   {s:'sC',k:'img',g:['#ffc2d9','#f06ba4'],tag:'Brand reel'},
+   {s:'sB',k:'list',p:'Creator',h:'Partnerships',items:['H-E-B','Toyota','LMNT','Safely','True Texas BBQ','Cowboy X Capital','Joe Leo Fine Tex Mex','Bowl and Barrel','The Rustic','Sweet Dreams Media']},
+   {s:'sC',k:'img',g:['#ffc2d9','#f06ba4'],tag:'Brand Reel'},
    {s:'sD',k:'viz',v:'aud',p:'Audience'}]},
- {w:'Host',type:'mic',m:'wedding',cap:"Hosting CC's wedding",g:['#ffdcc8','#ff8fbd'],text:'Hosting an event or launch?',btn:'Book me to host',cards:[
+ {w:'Host',type:'mic',m:'wedding',cap:"Hosting CC's Wedding",g:['#ffdcc8','#ff8fbd'],text:'Hosting an event or launch?',btn:'Book Me to Host',cards:[
    {s:'sB',k:'viz',v:'host',p:'Hosting'},
-   {s:'sC',k:'note',h:'Live, on camera, on brand',p:'Events',who:''},
-   {s:'sD',k:'img',m:'mystery',g:['#e9c8ff','#ec4d93'],tag:'Murder mystery'}]},
- {w:'Hello',type:'sparkle',m:'headshot',cap:'Headshot',g:['#fff0a8','#ff9cc3'],text:'Not sure yet? Say hello.',btn:'Start a project',cards:[
-   {s:'sB',k:'note',h:'Replies within 24 hours',p:'Bookings',who:''},
+   {s:'sC',k:'note',h:'Live, On Camera, On Brand',p:'Events',who:''},
+   {s:'sD',k:'img',m:'mystery',g:['#e9c8ff','#ec4d93'],tag:'Murder Mystery'}]},
+ {w:'Hello',type:'sparkle',m:'headshot',cap:'Headshot',g:['#fff0a8','#ff9cc3'],text:'Not sure yet? Say hello.',btn:'Start a Project',cards:[
+   {s:'sB',k:'note',h:'Replies Within 24 Hours',p:'Bookings',who:''},
    {s:'sC',k:'img',g:['#ffd0e1','#ff8fbd'],tag:'Portrait'},
    {s:'sD',k:'img',m:'blackShot',g:['#3a2a33','#0d070a'],tag:'Headshot'}]}
 ];
 // Fallback tiles shown until live items exist. Live items live in the page database.
 var GALLERY=[
- {title:'Spring lookbook',cat:'Modeling',caption:'Editorial shoot',g:['#ff9cc3','#ec4d93']},{title:'Short film lead',cat:'Acting',caption:'Still from set',g:['#ffb3d0','#f06ba4']},
- {title:'Kathak fusion',cat:'Dance',caption:'Stage performance',g:['#e9c8ff','#ff7eb0']},{title:'Beauty launch',cat:'Content',caption:'Reel series',g:['#ffe27a','#ec5c9a']},
- {title:'Runway weekend',cat:'Modeling',caption:'Designer showcase',g:['#ffbcd5','#ff6fa5']},{title:'Ad film',cat:'Acting',caption:'30-second spot',g:['#ffd0b8','#f06ba4']},
- {title:'Sangeet set',cat:'Dance',caption:'Choreography',g:['#ffb0cd','#ec4d93']},{title:'Day in my life',cat:'Content',caption:'Creator vlog',g:['#ffc2d8','#ff7eb0']},
- {title:'Brand collab',cat:'Collabs',caption:'Paid partnership',g:['#ffd9a8','#ff8fbd']},{title:'GRWM',cat:'Content',caption:'Get ready with me',g:['#ffc9de','#ec4d93']}];
+ {title:'Spring Lookbook',cat:'Modeling',caption:'Editorial Shoot',g:['#ff9cc3','#ec4d93']},{title:'Short Film Lead',cat:'Acting',caption:'Still From Set',g:['#ffb3d0','#f06ba4']},
+ {title:'Kathak Fusion',cat:'Dance',caption:'Stage Performance',g:['#e9c8ff','#ff7eb0']},{title:'Beauty Launch',cat:'Content',caption:'Reel Series',g:['#ffe27a','#ec5c9a']},
+ {title:'Runway Weekend',cat:'Modeling',caption:'Designer Showcase',g:['#ffbcd5','#ff6fa5']},{title:'Ad Film',cat:'Acting',caption:'30-Second Spot',g:['#ffd0b8','#f06ba4']},
+ {title:'Sangeet Set',cat:'Dance',caption:'Choreography',g:['#ffb0cd','#ec4d93']},{title:'Day in My Life',cat:'Content',caption:'Creator Vlog',g:['#ffc2d8','#ff7eb0']},
+ {title:'Brand Collab',cat:'Collabs',caption:'Paid Partnership',g:['#ffd9a8','#ff8fbd']},{title:'GRWM',cat:'Content',caption:'Get Ready With Me',g:['#ffc9de','#ec4d93']}];
 var REEL_CH=[{f:0,n:'Acting',g:['#ff8fbd','#ec4d93']},{f:.25,n:'Modeling',g:['#ffd0a8','#ff8fbd']},{f:.5,n:'Dance',g:['#e0b9ff','#ff7eb0']},{f:.75,n:'Content',g:['#ffe27a','#ffa6c9']}];
 var PARTS=['Fashion','Beauty','Jewellery','Lifestyle','Travel','Music'];
 var FESTIVALS=['Oak Cliff Film Festival','Summer League Film Festival','Texas Horror Cult','Cine Vista Oasis Film Awards','Athens International Art Film Festival','Reale Film Festival'];
@@ -115,16 +115,16 @@ var VIZ={reach:'<div class="vb"><span class="bub" style="width:84px;height:84px"
   /* ---- contact bar + links ---- */
   $('barMail').textContent=CONFIG.email;$('mail').textContent=CONFIG.email;$('m2').textContent=CONFIG.email;
   $('barCopy').onclick=function(){copy(CONFIG.email,this,$('barMail'))};$('cm').onclick=function(){copy(CONFIG.email,this,$('mail'))};
-  var SOC=[['Instagram',LINKS.instagram],['Modeling account',LINKS.models],['IMDb',LINKS.imdb],['LinkedIn',LINKS.linkedin],['YouTube',LINKS.youtube],['TikTok',LINKS.tiktok]];
+  var SOC=[['Instagram',LINKS.instagram],['Modeling Account',LINKS.models],['IMDb',LINKS.imdb],['LinkedIn',LINKS.linkedin],['YouTube',LINKS.youtube],['TikTok',LINKS.tiktok]];
   var fd=$('find'),fs=$('fsoc');
   SOC.forEach(function(s){var ok=okUrl(s[1]);var a=ok?el('a',null,s[0]):el('span',null,s[0]+' (soon)');if(ok){a.href=s[1];a.target='_blank';a.rel='noopener'}fd.appendChild(a);
     var li=el('li',ok?'':'off');if(ok){var b=el('a',null,s[0]);b.href=s[1];b.target='_blank';b.rel='noopener';li.appendChild(b)}else li.textContent=s[0]+' (soon)';fs.appendChild(li)});
-  var lk=el('a',null,'Link page');lk.href='#links';lk.setAttribute('data-links','');fd.appendChild(lk);
-  var imdb=$('imdbBtn');if(okUrl(LINKS.imdb)){imdb.href=LINKS.imdb}else{imdb.setAttribute('aria-disabled','true');imdb.textContent='IMDb coming soon';imdb.removeAttribute('target')}
+  var lk=el('a',null,'Link Page');lk.href='#links';lk.setAttribute('data-links','');fd.appendChild(lk);
+  var imdb=$('imdbBtn');if(okUrl(LINKS.imdb)){imdb.href=LINKS.imdb}else{imdb.setAttribute('aria-disabled','true');imdb.textContent='IMDb Coming Soon';imdb.removeAttribute('target')}
   // link-in-bio overlay
   var lkEl=$('links'),list=$('lkList');
   function addLk(label,href,cls,inpage){var a;if(href){a=el('a',cls||'',label);a.href=href;if(!inpage){a.target='_blank';a.rel='noopener'}else a.onclick=function(){closeLinks()}}else{a=el('div','off',label+' (soon)')}list.appendChild(a)}
-  addLk('Book me','#book','pri',true);addLk('Watch my reel','#reel','',true);addLk('Gallery','#gallery','',true);addLk('Comp card','#comp','',true);addLk('Work with me','#ways','',true);addLk('Brand deals and sponsorships','#partner','',true);
+  addLk('Book Me','#book','pri',true);addLk('Watch My Reel','#reel','',true);addLk('Gallery','#gallery','',true);addLk('Comp Card','#comp','',true);addLk('Work With Me','#ways','',true);addLk('Brand Deals and Sponsorships','#partner','',true);
   SOC.forEach(function(s){addLk(s[0],okUrl(s[1])?s[1]:'','',false)});
   function openLinks(){lkEl.hidden=false;document.body.style.overflow='hidden';try{history.replaceState(null,'','#links')}catch(e){}}
   function closeLinks(){lkEl.hidden=true;document.body.style.overflow='';try{history.replaceState(null,'','#')}catch(e){}}
@@ -154,12 +154,12 @@ var VIZ={reach:'<div class="vb"><span class="bub" style="width:84px;height:84px"
   $('ccMain').style.background='linear-gradient(160deg,'+cg[0][0]+','+cg[0][1]+')';
   $('ccRow').innerHTML=cg.slice(1).map(function(g){return '<div style="background:linear-gradient(160deg,'+g[0]+','+g[1]+')"></div>'}).join('');
   var ML=[['Height','height'],['Bust','bust'],['Waist','waist'],['Hips','hips'],['Dress','dress'],['Shoes','shoes'],['Hair','hair'],['Eyes','eyes']];
-  $('meas').innerHTML=ML.map(function(m){return '<div><dt>'+m[0]+'</dt><dd>'+esc(COMP[m[1]]||'On request')+'</dd></div>'}).join('');
+  $('meas').innerHTML=ML.map(function(m){return '<div><dt>'+m[0]+'</dt><dd>'+esc(COMP[m[1]]||'On Request')+'</dd></div>'}).join('');
   $('ccContact').textContent=CONFIG.email+'  ·  @smrit0pia  ·  @smritimodels';
   var flip=$('flip');function doFlip(){flip.classList.toggle('back')}flip.onclick=doFlip;$('flipBtn').onclick=doFlip;
 
   document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('[data-cat]');if(!a)return;[].forEach.call($('gfilters').children,function(b){if(b.textContent===a.getAttribute('data-cat'))b.click()})});
-  var rb=$('resumeBtn');if(MEDIA.resume){rb.href=MEDIA.resume;rb.target='_blank';rb.rel='noopener'}else{rb.setAttribute('aria-disabled','true');rb.textContent='Acting resume coming soon'}
+  var rb=$('resumeBtn');if(MEDIA.resume){rb.href=MEDIA.resume;rb.target='_blank';rb.rel='noopener'}else{rb.setAttribute('aria-disabled','true');rb.textContent='Acting Resume Coming Soon'}
 
   /* ---- form ---- */
   $('form').addEventListener('submit',function(e){e.preventDefault();var v=function(i){return $(i).value.trim()};var miss=['fn','fe','fm'].filter(function(i){return !v(i)});if(miss.length){$(miss[0]).focus();return}
@@ -173,7 +173,7 @@ var VIZ={reach:'<div class="vb"><span class="bub" style="width:84px;height:84px"
     $('ticks').innerHTML=REEL_CH.slice(1).map(function(c){return '<i class="tick" style="left:'+(c.f*100)+'%"></i>'}).join('');
     var chap=$('chap');chap.innerHTML='<h3>Chapters</h3>';
     REEL_CH.forEach(function(c,i){var b=el('button');b.innerHTML='<i style="background:linear-gradient(160deg,'+c.g[0]+','+c.g[1]+')"></i>'+esc(c.n)+'<small></small>';b.onclick=function(){seek(c.f);play(true)};chap.appendChild(b)});
-    var ext=el('a','btn soft ext','Watch more on Instagram');ext.href=LINKS.instagram;ext.target='_blank';ext.rel='noopener';chap.appendChild(ext);
+    var ext=el('a','btn soft ext','Watch More on Instagram');ext.href=LINKS.instagram;ext.target='_blank';ext.rel='noopener';chap.appendChild(ext);
     function fmt(s){s=Math.max(0,Math.floor(s));return Math.floor(s/60)+':'+('0'+(s%60)).slice(-2)}
     function setSrc(src){st.src=src||'';if(vid){vid.remove();vid=null}
       if(st.src&&okUrl(st.src)){vid=document.createElement('video');vid.src=st.src;vid.playsInline=true;vid.preload='metadata';pv.insertBefore(vid,pv.firstChild);
@@ -210,7 +210,7 @@ var VIZ={reach:'<div class="vb"><span class="bub" style="width:84px;height:84px"
       if(x.img&&(okUrl(x.img)||/^gallery\/[\w-]+\.jpg$/.test(x.img)))t.dataset.bg=x.img;else{var g=x.g||['#ffb3d0','#ec4d93'];t.style.backgroundImage='linear-gradient(150deg,'+g[0]+','+g[1]+')'}
       t.setAttribute('aria-label',(x.title||'Gallery item')+'. Click to show details');
       var info=el('div','info');info.appendChild(el('b',null,x.title||''));info.appendChild(el('small',null,[x.cat,x.caption].filter(Boolean).join(' · ')));
-      if(okUrl(x.link)){var a=el('a',null,'View post');a.href=x.link;a.target='_blank';a.rel='noopener';a.onclick=function(e){e.stopPropagation()};info.appendChild(a)}
+      if(okUrl(x.link)){var a=el('a',null,'View Post');a.href=x.link;a.target='_blank';a.rel='noopener';a.onclick=function(e){e.stopPropagation()};info.appendChild(a)}
       t.appendChild(info);
       if(isAdmin&&items&&items.length&&gdb){var d=el('span','dx','×');d.dataset.id=x.id;d.setAttribute('role','button');d.setAttribute('aria-label','Remove from gallery');t.appendChild(d)}
       nodes.push(t)});
@@ -293,11 +293,11 @@ var VIZ={reach:'<div class="vb"><span class="bub" style="width:84px;height:84px"
       gdb=await claude.use('db');if(!gdb)return;
       var user=await claude.use('user');try{isAdmin=user?!!(await user.canEdit()):false}catch(e){}
       $('gform').hidden=!isAdmin;if(isAdmin)$('reelAdmin').hidden=false;
-      var timer=setTimeout(function(){setLive(false,'Sample tiles')},10000);
+      var timer=setTimeout(function(){setLive(false,'Sample Tiles')},10000);
       gdb.collection('gallery').orderBy('ts','desc').limit(80).onSnapshot(function(s){clearTimeout(timer);
         items=s.docs.map(function(d){var o=Object.assign({},d.data());o.id=d.id;return o});
         if(items.length){setLive(true,'Live');$('gnote').textContent='Updates appear here in real time.'}else{setLive(true,'Live. Waiting for first post');$('gnote').textContent='Sample tiles until the first post is added.'}
-        render()},function(){setLive(false,'Sample tiles')});
+        render()},function(){setLive(false,'Sample Tiles')});
       gdb.doc('site/reel').onSnapshot(function(d){var v=d.exists&&d.data();if(v&&v.src&&window.__setReel)window.__setReel(v.src)},function(){});
     }catch(e){}
   })();
@@ -490,4 +490,12 @@ row.appendChild(ul);box.appendChild(row);g.replaceWith(box)})();
 (function(){if(!window.IntersectionObserver)return;
   var io=new IntersectionObserver(function(es){es.forEach(function(e){e.target.classList.toggle('zz',!e.isIntersecting)})},{rootMargin:'100px'});
   [].forEach.call(document.querySelectorAll('.road,.map,.onair,.lrows,.mname'),function(n){io.observe(n)});
+})();
+
+/* ---- header: mark the section on screen ---- */
+(function(){
+  var links=[].slice.call(document.querySelectorAll('.tabs-top a[href^="#"]:not([data-links])'));
+  function mark(){var line=innerHeight*.4,hit=null;links.forEach(function(a){var s=document.querySelector(a.getAttribute('href'));if(s&&s.getBoundingClientRect().top<=line)hit=a});
+    links.forEach(function(a){a.classList.toggle('on',a===hit);if(a===hit)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current')})}
+  addEventListener('scroll',mark,{passive:true});addEventListener('resize',mark);mark();
 })();
