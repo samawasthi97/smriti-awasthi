@@ -23,7 +23,7 @@ var MEDIA={
 // Leave a link as '' until it exists. Empty ones show as "soon".
 var LINKS={instagram:'https://www.instagram.com/smrit0pia/',models:'https://www.instagram.com/smritimodels/',imdb:'',linkedin:'',youtube:'',tiktok:''};
 var AGENCY={name:'Agency name here',contact:'agent@example.com'};
-var COMP={height:'',bust:'',waist:'',hips:'',shoes:'',hair:'',eyes:'',dress:''};
+var COMP={height:'5\'5"',bust:'',waist:'',hips:'',shoes:'',hair:'Dark Brown',eyes:'Brown',dress:''};
 var SLIDES=[
  {w:'Cast',type:'clap',m:'castMain',cap:'Slimbo Scene',g:['#ffc2d9','#ff8fbd'],text:'Need a lead who carries a scene?',btn:'Cast Me',cards:[
    {s:'sA',k:'img',m:'hinge',g:['#ffd0e1','#ff9cc3'],tag:'Hinge Spec Ad'},
