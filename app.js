@@ -124,7 +124,7 @@ var VIZ={reach:'<div class="vb"><span class="bub" style="width:84px;height:84px"
   // link-in-bio overlay
   var lkEl=$('links'),list=$('lkList');
   function addLk(label,href,cls,inpage){var a;if(href){a=el('a',cls||'',label);a.href=href;if(!inpage){a.target='_blank';a.rel='noopener'}else a.onclick=function(){closeLinks()}}else{a=el('div','off',label+' (Soon)')}list.appendChild(a)}
-  addLk('Book Me','#book','pri',true);addLk('Watch My Reel','#reel','',true);addLk('Gallery','#gallery','',true);addLk('Comp Card','#comp','',true);addLk('Work With Me','#ways','',true);addLk('Brand Deals and Sponsorships','#partner','',true);
+  addLk('Book Me','#book','pri',true);addLk('Watch My Reel','#reel','',true);addLk('Gallery','#gallery','',true);addLk('Comp Card','#comp','',true);addLk('Work With Me','#ways','',true);addLk('Media Kit','#partner','',true);
   SOC.forEach(function(s){addLk(s[0],okUrl(s[1])?s[1]:'','',false)});
   function openLinks(){lkEl.hidden=false;document.body.style.overflow='hidden';try{history.replaceState(null,'','#links')}catch(e){}}
   function closeLinks(){lkEl.hidden=true;document.body.style.overflow='';try{history.replaceState(null,'','#')}catch(e){}}
