@@ -246,12 +246,6 @@ h1.big em,h2.big em{font-style:normal;color:var(--pink-deep)}
 
 /* partnerships */
 .agency{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:36px}
-.ac{background:#fff;border:1px solid var(--line);border-radius:30px;padding:26px;display:flex;flex-direction:column;gap:12px;min-width:0}
-.ac:nth-child(2){background:var(--pink-deep);color:#fff;border-color:transparent}.ac:nth-child(2) p,.ac:nth-child(2) li{color:#ffe7f1}
-.ac h3{margin:0;font-size:26px;letter-spacing:-.04em;font-weight:500}
-.ac p{margin:0;color:var(--muted);font-size:15px}
-.ac ul{margin:0;padding-left:18px;color:var(--muted);font-size:14px;display:flex;flex-direction:column;gap:4px}
-.ac .btn{margin-top:auto;align-self:flex-start}
 .rep{margin-top:16px;background:var(--dark);color:var(--on-dark);border-radius:30px;padding:26px;display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:20px;align-items:center}
 .rep small{display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#d6aebf}
 .rep b{font-size:19px;font-weight:600}
@@ -363,7 +357,6 @@ footer{position:relative;z-index:3;background:var(--bg);padding-block:60px 24px;
  .mhi .fc .ig{background:var(--blush);padding:13px;font-size:15px;border-radius:12px}
  .step{flex:0 0 78%;scroll-snap-align:start}
  .step .n{margin-top:0}
- .agency .ac{flex:0 0 84%;scroll-snap-align:start}
  #keyAnchor{height:340px}
  .btn{min-height:46px}
  input,select,textarea{font-size:16px!important}
@@ -430,6 +423,8 @@ footer{position:relative;z-index:3;background:var(--bg);padding-block:60px 24px;
 .road i{display:grid;place-items:center;flex:none;width:32px;height:32px;border-radius:50%;background:var(--pink);color:var(--ink);font-style:normal;font-weight:700}
 .road h4{margin:0 0 4px;font-size:17px;line-height:1.2}
 .road p{margin:0;font-size:14px}
+.btabs.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:760px){.btabs.three{grid-template-columns:1fr}}
 .fine-note{font-size:13px;opacity:.7;margin:16px 0 0;text-align:center}
 .kit.reach{display:block}
 .mapbox{margin:22px 0 0}
@@ -508,10 +503,6 @@ footer{position:relative;z-index:3;background:var(--bg);padding-block:60px 24px;
 /* partnerships and media kit, one panel */
 .kit .sub{max-width:640px}
 .ways-h{margin:44px 0 0;text-align:center;font-size:clamp(24px,3vw,36px);font-weight:500;letter-spacing:-.04em}
-.kit .agency{margin-top:18px}
-.kit .ac{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.1)}
-.kit .ac p,.kit .ac ul{color:#e8cbd9}
-.kit .ac:nth-child(2){background:var(--pink-deep);border-color:transparent}.kit .ac:nth-child(2) p,.kit .ac:nth-child(2) ul{color:#fff}
 /* hosted numbers as a tidy 2 by 2 grid */
 .kit .host{display:grid;grid-template-columns:1fr 1fr;gap:10px;align-content:center;align-items:stretch;text-align:center}
 .kit .host>h3,.kit .host>.onair{grid-column:1/-1;justify-content:center}
@@ -746,11 +737,31 @@ footer{padding-block:32px 20px;border-top:0}
       <div class="tile host"><h3>Hosted Live</h3><div><b class="cn">50</b><span>murder mysteries hosted and performed</span></div><div><b class="cn">12</b><span>birthdays hosted and performed</span></div><div><b class="cn">10</b><span>weddings emceed</span></div><div><b class="cn">30+</b><span>dance performances, shoots, music videos and stage work</span></div><div class="onair"><em>On Air</em><span>Radio show host</span></div></div>
     </div>
     </div>
-    <h3 class="ways-h">Ways to Work Together</h3>
-    <div class="agency">
-      <div class="ac"><h3>Agencies and Representation</h3><p>Casting directors, agents and managers can request breakdowns, availability and my comp card.</p><ul><li>Self-tapes and audition requests</li><li>Comp card and reel on request</li><li>Open to representation talks</li></ul><a class="btn pink" href="#book" data-pre="Agency / Representation">Contact for Casting</a></div>
-      <div class="ac"><h3>Sponsorships</h3><p>Long-term partnerships where I represent your brand across the year.</p><ul><li>Brand ambassador terms</li><li>Event and launch appearances</li><li>Dance and creator sponsorship</li></ul><a class="btn butter" href="#book" data-pre="Sponsorship">Discuss a Sponsorship</a></div>
-      <div class="ac"><h3>Brand Deals</h3><p>Campaign work with clear deliverables, usage and timelines.</p><ul><li>Instagram reels and stories</li><li>UGC video and photo sets</li><li>Campaign face and lookbooks</li></ul><a class="btn pink" href="#book" data-pre="Brand Deal">Start a Brand Deal</a></div>
+    <h3 class="ways-h">Ways to Partner</h3>
+    <div class="btabs three" role="tablist" aria-label="Ways to partner"><button type="button" role="tab" id="pt0" aria-controls="pp0" aria-selected="true">Agencies<small>Casting and representation</small></button><button type="button" role="tab" id="pt1" aria-controls="pp1" aria-selected="false">Sponsorships<small>Long-term partnerships</small></button><button type="button" role="tab" id="pt2" aria-controls="pp2" aria-selected="false">Brand Deals<small>Campaigns with set deliverables</small></button></div>
+    <div class="bpanel" id="pp0" role="tabpanel" aria-labelledby="pt0">
+      <div class="bcols">
+        <div><h3>Agencies and Representation</h3><p>Casting directors, agents and managers can request breakdowns, availability and my comp card.</p><ul class="good"><li>Self-tapes and audition requests</li><li>Comp card and reel on request</li><li>Open to representation talks</li></ul></div>
+        <div class="send"><h4>What to Send Me</h4><ul><li>Your agency or casting company</li><li>The role or type of representation</li><li>Dates and deadlines</li><li>Location and terms</li></ul><a class="btn butter" href="#book" data-pre="Agency / Representation">Contact for Casting &rarr;</a></div>
+      </div>
+      <h4 class="next">What Happens Next</h4>
+      <ol class="road"><li><i>1</i><div><h4>Get in touch</h4><p>Tell me who you are and what you are casting or offering.</p></div></li><li><i>2</i><div><h4>Reply</h4><p>I reply within 24 hours with my availability.</p></div></li><li><i>3</i><div><h4>Review</h4><p>I share my comp card, reel or a self-tape.</p></div></li><li><i>4</i><div><h4>Next steps</h4><p>We agree on an audition, booking or representation talk.</p></div></li></ol>
+    </div>
+    <div class="bpanel" id="pp1" role="tabpanel" aria-labelledby="pt1" hidden>
+      <div class="bcols">
+        <div><h3>Sponsorships</h3><p>Long-term partnerships where I represent your brand across the year.</p><ul class="good"><li>Brand ambassador terms</li><li>Event and launch appearances</li><li>Dance and creator sponsorship</li></ul></div>
+        <div class="send"><h4>What to Send Me</h4><ul><li>Your brand and goals</li><li>How long you want to partner</li><li>Appearances and content you expect</li><li>Budget range, if you have one</li></ul><a class="btn butter" href="#book" data-pre="Sponsorship">Discuss a Sponsorship &rarr;</a></div>
+      </div>
+      <h4 class="next">What Happens Next</h4>
+      <ol class="road"><li><i>1</i><div><h4>Share your goals</h4><p>Tell me about the brand and the year ahead.</p></div></li><li><i>2</i><div><h4>Get a proposal</h4><p>I reply within 24 hours and follow up with terms in writing.</p></div></li><li><i>3</i><div><h4>Agree</h4><p>We confirm term, appearances, content and usage.</p></div></li><li><i>4</i><div><h4>Represent</h4><p>I show up for your brand as agreed.</p></div></li></ol>
+    </div>
+    <div class="bpanel" id="pp2" role="tabpanel" aria-labelledby="pt2" hidden>
+      <div class="bcols">
+        <div><h3>Brand Deals</h3><p>Campaign work with clear deliverables, usage and timelines.</p><ul class="good"><li>Instagram reels and stories</li><li>UGC video and photo sets</li><li>Campaign face and lookbooks</li></ul></div>
+        <div class="send"><h4>What to Send Me</h4><ul><li>The product and campaign idea</li><li>Deliverables you need</li><li>Where it will run, and for how long</li><li>Posting date and budget range</li></ul><a class="btn butter" href="#book" data-pre="Brand Deal">Start a Brand Deal &rarr;</a></div>
+      </div>
+      <h4 class="next">What Happens Next</h4>
+      <ol class="road"><li><i>1</i><div><h4>Send the brief</h4><p>Share the product, deliverables and dates.</p></div></li><li><i>2</i><div><h4>Get a quote</h4><p>I reply within 24 hours and confirm scope and rates in writing.</p></div></li><li><i>3</i><div><h4>Create</h4><p>I shoot the content and you approve it.</p></div></li><li><i>4</i><div><h4>Deliver</h4><p>I post or hand over the files as agreed.</p></div></li></ol>
     </div>
     <div class="rep" hidden><div><small>Represented By</small><b id="repName"></b></div><div><small>Agent Contact</small><b id="repMail"></b></div><div><small>Rates</small><b>Shared on request</b></div></div>
     <div class="kitfoot"><div class="parts" id="parts"></div><a class="btn butter" href="#book" data-pre="Brand Deal">Request the Full Kit</a></div>
@@ -804,6 +815,6 @@ footer{padding-block:32px 20px;border-top:0}
   </div>
 </div>
 
-<script src="app.js?v=11" defer></script>
+<script src="app.js?v=12" defer></script>
 </body>
 </html>

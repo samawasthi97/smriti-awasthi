@@ -139,9 +139,10 @@ var VIZ={reach:'<div class="vb"><span class="bub" style="width:84px;height:84px"
   $('repName').textContent=AGENCY.name;$('repMail').textContent=AGENCY.contact;
 
   /* ---- ways ---- */
-  var tabs=[].slice.call(document.querySelectorAll('.btabs button'));
-  function pick(i){tabs.forEach(function(b,k){b.setAttribute('aria-selected',k===i);b.tabIndex=k===i?0:-1;$('bp'+k).hidden=k!==i})}
-  tabs.forEach(function(b,i){b.onclick=function(){pick(i)};b.onkeydown=function(e){var d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(d){var n=(i+d+tabs.length)%tabs.length;pick(n);tabs[n].focus();e.stopPropagation()}}});pick(0);
+  [].forEach.call(document.querySelectorAll('.btabs'),function(list){
+    var tabs=[].slice.call(list.querySelectorAll('button'));
+    function pick(i){tabs.forEach(function(b,k){b.setAttribute('aria-selected',k===i);b.tabIndex=k===i?0:-1;$(b.getAttribute('aria-controls')).hidden=k!==i})}
+    tabs.forEach(function(b,i){b.onclick=function(){pick(i)};b.onkeydown=function(e){var d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(d){var n=(i+d+tabs.length)%tabs.length;pick(n);tabs[n].focus();e.stopPropagation()}}});pick(0)});
 
   /* ---- credits ---- */
   var ct=$('ctabs'),cr=$('creds'),ckeys=Object.keys(CREDITS);
