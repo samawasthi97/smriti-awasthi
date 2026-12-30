@@ -406,29 +406,31 @@ footer{position:relative;z-index:3;background:var(--bg);padding-block:60px 24px;
 .fests li span{font-size:11px;letter-spacing:.2em;text-transform:uppercase}
 .work{background:radial-gradient(120% 80% at 100% 0,#4a1e3a,var(--dark) 60%);color:var(--on-dark);border-radius:36px;padding:clamp(22px,4vw,56px)}
 .work h2,.reach h2{font-size:clamp(34px,5vw,68px)}
+.work .lead{margin:8px 0 0;opacity:.8}
 .btabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:26px 0 14px}
-.btabs button{border:1px solid rgba(255,255,255,.2);background:transparent;color:var(--on-dark);border-radius:99px;padding:14px 8px;font:600 15px var(--ui);cursor:pointer;transition:background .25s,color .25s}
+.btabs button{border:1px solid rgba(255,255,255,.2);background:transparent;color:var(--on-dark);border-radius:20px;padding:12px 8px;font:600 15px var(--ui);cursor:pointer;transition:background .25s,color .25s}
+.btabs button small{display:block;font-size:12px;font-weight:500;opacity:.7;margin-top:2px}
 .btabs button[aria-selected=true]{background:var(--pink);border-color:var(--pink);color:var(--ink)}
-.bpanel{display:grid;grid-template-columns:1.2fr 1fr;gap:28px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:26px;padding:clamp(20px,3vw,36px)}
+.bpanel{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:26px;padding:clamp(18px,3vw,36px)}
+.bcols{display:grid;grid-template-columns:1fr 1fr;gap:28px}
 .bpanel h3{margin:0 0 8px;font-size:clamp(26px,3vw,38px);letter-spacing:-.03em;line-height:1.05}
-.bpanel p{margin:0 0 18px;opacity:.85}
-.bpanel ul{list-style:none;margin:0;padding:0;align-self:center}
-.bpanel li{padding:11px 0 11px 28px;position:relative;border-top:1px solid rgba(255,255,255,.14)}
-.bpanel li::before{content:"\2726";position:absolute;left:2px;color:var(--butter)}
-.road{list-style:none;margin:38px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;position:relative}
-.road::before{content:"";position:absolute;left:4%;right:4%;top:22px;height:3px;border-radius:3px;background:linear-gradient(90deg,var(--pink),var(--butter),var(--pink),var(--butter));background-size:200% 100%;animation:flow 4s linear infinite}
-.road li{position:relative}
-.road i{position:relative;display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:var(--pink-deep);box-shadow:0 0 0 6px var(--dark),0 0 26px 6px rgba(255,143,189,.55);font-style:normal;font-weight:700;margin-bottom:16px}
-.road .when{display:block;font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--butter)}
-.road h4{margin:4px 0 10px;font-size:20px;line-height:1.15}
-.road p{margin:0 0 10px;font-size:14px;opacity:.9}
-.road p b{display:block;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--pink)}
-@keyframes flow{to{background-position:-200% 0}}
-.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:28px 0 0}
-.facts div{background:var(--butter);color:var(--ink);border-radius:18px;padding:14px 16px}
-.facts dt{font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;opacity:.65}
-.facts dd{margin:4px 0 0;font-weight:700;line-height:1.2}
-.fine-note{font-size:12px;opacity:.6;margin:14px 0 0}
+.bpanel p{margin:0 0 16px;opacity:.85}
+.bpanel ul{list-style:none;margin:0;padding:0}
+.bpanel li{position:relative}
+.good li{padding:10px 0 10px 28px;border-top:1px solid rgba(255,255,255,.14)}
+.good li::before{content:"\2726";position:absolute;left:2px;color:var(--butter)}
+.send{background:var(--on-dark);color:var(--ink);border-radius:20px;padding:22px}
+.send h4{margin:0 0 8px;font-size:18px}
+.send li{padding:6px 0 6px 28px;font-size:15px}
+.send li::before{content:"\2713";position:absolute;left:2px;font-weight:700;color:var(--pink-deep)}
+.send .btn{margin-top:16px}
+.next{margin:28px 0 14px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--butter)}
+.road{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.road li{display:flex;flex-direction:column;gap:10px;background:rgba(255,255,255,.06);border-radius:18px;padding:16px}
+.road i{display:grid;place-items:center;flex:none;width:32px;height:32px;border-radius:50%;background:var(--pink);color:var(--ink);font-style:normal;font-weight:700}
+.road h4{margin:0 0 4px;font-size:17px;line-height:1.2}
+.road p{margin:0;font-size:14px}
+.fine-note{font-size:13px;opacity:.7;margin:16px 0 0;text-align:center}
 .kit.reach{display:block}
 .mapbox{margin:22px 0 0}
 .map{width:100%;height:auto;display:block}
@@ -478,21 +480,18 @@ footer{position:relative;z-index:3;background:var(--bg);padding-block:60px 24px;
  .logos{grid-template-columns:repeat(2,minmax(0,1fr))}
  .fests{grid-template-columns:1fr}.fests li{min-height:118px}
  .btabs{grid-template-columns:1fr 1fr}
- .bpanel{grid-template-columns:1fr;gap:12px}
- .road{grid-template-columns:1fr;gap:26px;margin-top:30px}
- .road::before{left:22px;right:auto;top:8px;bottom:8px;height:auto;width:3px;background:linear-gradient(180deg,var(--pink),var(--butter),var(--pink))}
- .road li{padding-left:66px}.road i{position:absolute;left:0;top:0}
- .facts{grid-template-columns:1fr 1fr}
+ .bcols{grid-template-columns:1fr;gap:18px}
+ .road{grid-template-columns:1fr;gap:8px}
+ .road li{flex-direction:row}
  .tile,.spike,.host,.orbit{grid-column:span 6}
  .work,.kit.reach{border-radius:28px;padding-inline:18px}
 }
-@media(prefers-reduced-motion:reduce){.road::before,.map .hub{animation:none}}
+@media(prefers-reduced-motion:reduce){.map .hub{animation:none}}
 .onair{display:flex;gap:10px;align-items:center}
 .onair em{font-style:normal;font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;background:#e5254b;color:#fff;border-radius:8px;padding:6px 10px;position:relative}
 .onair em::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:0 0 18px 4px rgba(229,37,75,.65);opacity:0;pointer-events:none;animation:onair 1.6s ease-in-out infinite}
 @keyframes onair{50%{opacity:1}}
 @media(prefers-reduced-motion:reduce){.onair em::after{animation:none}}
-.road::before{will-change:transform}
 .zz,.zz::before,.zz *,.zz *::after{animation-play-state:paused!important}
 
 /* the 3D object is the button: deeper backdrop behind it, and the flat button steps aside */
@@ -675,20 +674,41 @@ footer{padding-block:32px 20px;border-top:0}
 <!-- ======= WORK WITH ME ======= -->
 <section class="b" id="ways">
   <div class="wrap"><div class="work">
-    <div class="center"><span class="kicker">Work With Me</span><h2 class="big">Pick Your Lane. Here's How It Goes.</h2></div>
-    <div class="btabs" role="tablist" aria-label="Ways to book"><button type="button" role="tab" id="bt0" aria-controls="bp0" aria-selected="true">Book a Shoot</button><button type="button" role="tab" id="bt1" aria-controls="bp1" aria-selected="false">Collaborate</button><button type="button" role="tab" id="bt2" aria-controls="bp2" aria-selected="false">Cast Me</button><button type="button" role="tab" id="bt3" aria-controls="bp3" aria-selected="false">Host or Dance</button></div>
+    <div class="center"><span class="kicker">Work With Me</span><h2 class="big">How Can We Work Together?</h2><p class="lead">Pick one to see what to send and what happens next.</p></div>
+    <div class="btabs" role="tablist" aria-label="Ways to book"><button type="button" role="tab" id="bt0" aria-controls="bp0" aria-selected="true">Book a Shoot<small>Models, campaigns, runway</small></button><button type="button" role="tab" id="bt1" aria-controls="bp1" aria-selected="false">Collaborate<small>Brand and creator content</small></button><button type="button" role="tab" id="bt2" aria-controls="bp2" aria-selected="false">Cast Me<small>Film, series, theatre</small></button><button type="button" role="tab" id="bt3" aria-controls="bp3" aria-selected="false">Host or Dance<small>Events, weddings, stage</small></button></div>
     <div class="bpanel" id="bp0" role="tabpanel" aria-labelledby="bt0">
-  <div><h3>Book a Shoot</h3><p>Campaigns, lookbooks, brand films and runway.</p><a class="btn butter" href="#book" data-pre="Modeling Shoot">Start a Booking &rarr;</a></div>
-  <ul><li>Campaign face and lookbooks</li><li>Photo and video sets</li><li>Usage and licensing agreed up front</li></ul></div><div class="bpanel" id="bp1" role="tabpanel" aria-labelledby="bt1" hidden>
-  <div><h3>Collaborate</h3><p>Creator partnerships across Instagram and short video. I handle concept, shoot and posting.</p><a class="btn butter" href="#book" data-pre="Brand Deal">Pitch a Collab &rarr;</a></div>
-  <ul><li>Instagram reels and stories</li><li>UGC video and photo sets</li><li>Long-term ambassador terms</li></ul></div><div class="bpanel" id="bp2" role="tabpanel" aria-labelledby="bt2" hidden>
-  <div><h3>Cast Me</h3><p>Self-tapes, audition requests and representation enquiries for film, series and theatre.</p><a class="btn butter" href="#book" data-pre="Acting / Casting">Send a Casting Call &rarr;</a></div>
-  <ul><li>Self-tapes and audition requests</li><li>Comp Card and reel on request</li><li>Open to representation talks</li></ul></div><div class="bpanel" id="bp3" role="tabpanel" aria-labelledby="bt3" hidden>
-  <div><h3>Host or Dance</h3><p>Events, launches, weddings, murder mysteries and stage performances.</p><a class="btn butter" href="#book" data-pre="Hosting / Event">Book the Date &rarr;</a></div>
-  <ul><li>Event and launch appearances</li><li>Murder mysteries, birthdays and weddings</li><li>Radio show host</li><li>Kathak, K-pop, Bollywood, salsa, ballroom, Bhangra and line dancing</li></ul></div>
-    <ol class="road"><li><i>1</i><span class="when">Day One</span><h4>Brief</h4><p><b>You</b>Send the idea, dates and where it will run.</p><p><b>Me</b>Confirm fit and availability.</p></li><li><i>2</i><span class="when">Within 24 Hours</span><h4>Quote and Terms</h4><p><b>You</b>Approve scope, usage and rates.</p><p><b>Me</b>Send a clear written quote.</p></li><li><i>3</i><span class="when">Before the Shoot</span><h4>Prep</h4><p><b>You</b>Share references and wardrobe notes.</p><p><b>Me</b>Learn lines, rehearse, approve looks.</p></li><li><i>4</i><span class="when">On the Day</span><h4>Shoot</h4><p><b>You</b>Direct the set.</p><p><b>Me</b>Arrive prepared and on time.</p></li><li><i>5</i><span class="when">After Wrap</span><h4>Deliver</h4><p><b>You</b>Receive approvals and files.</p><p><b>Me</b>Post or hand over as agreed.</p></li></ol>
-    <dl class="facts"><div><dt>Replies</dt><dd>Within 24 hours</dd></div><div><dt>Quote</dt><dd>Clear and in writing</dd></div><div><dt>Usage and Licensing</dt><dd>Agreed before the shoot</dd></div><div><dt>Rates</dt><dd>Shared on request</dd></div></dl>
-    <p class="fine-note">Timings are typical and can change per project.</p>
+      <div class="bcols">
+        <div><h3>Book a Shoot</h3><p>Campaigns, lookbooks, brand films and runway.</p><ul class="good"><li>Campaign face and lookbooks</li><li>Photo and video sets</li><li>Runway and brand films</li></ul></div>
+        <div class="send"><h4>What to Send Me</h4><ul><li>Concept and mood references</li><li>Shoot date and location</li><li>Where the images will run, and for how long</li><li>Budget range, if you have one</li></ul><a class="btn butter" href="#book" data-pre="Modeling Shoot">Start a Booking &rarr;</a></div>
+      </div>
+      <h4 class="next">What Happens Next</h4>
+      <ol class="road"><li><i>1</i><div><h4>Send the brief</h4><p>Share the idea, dates and usage.</p></div></li><li><i>2</i><div><h4>Get a quote</h4><p>I reply within 24 hours and confirm the quote in writing.</p></div></li><li><i>3</i><div><h4>Prep</h4><p>We agree usage, wardrobe and looks before the shoot.</p></div></li><li><i>4</i><div><h4>Shoot and deliver</h4><p>I arrive prepared, then hand over or post as agreed.</p></div></li></ol>
+    </div>
+    <div class="bpanel" id="bp1" role="tabpanel" aria-labelledby="bt1" hidden>
+      <div class="bcols">
+        <div><h3>Collaborate</h3><p>Creator partnerships across Instagram and short video. I handle concept, shoot and posting.</p><ul class="good"><li>Instagram reels and stories</li><li>UGC video and photo sets</li><li>Long-term ambassador terms</li></ul></div>
+        <div class="send"><h4>What to Send Me</h4><ul><li>Your brand and the product</li><li>Deliverables you want, such as reels, stories or UGC</li><li>Target posting date</li><li>Budget range, if you have one</li></ul><a class="btn butter" href="#book" data-pre="Brand Deal">Pitch a Collab &rarr;</a></div>
+      </div>
+      <h4 class="next">What Happens Next</h4>
+      <ol class="road"><li><i>1</i><div><h4>Send the pitch</h4><p>Share the product, goal and dates.</p></div></li><li><i>2</i><div><h4>Get a quote</h4><p>I reply within 24 hours and confirm scope and rates in writing.</p></div></li><li><i>3</i><div><h4>Create</h4><p>I plan the concept and shoot it. You approve before it goes live.</p></div></li><li><i>4</i><div><h4>Post</h4><p>I publish or hand over the files as agreed.</p></div></li></ol>
+    </div>
+    <div class="bpanel" id="bp2" role="tabpanel" aria-labelledby="bt2" hidden>
+      <div class="bcols">
+        <div><h3>Cast Me</h3><p>Audition requests and representation enquiries for film, series and theatre.</p><ul class="good"><li>Self-tapes and audition requests</li><li>Comp card and reel on request</li><li>Open to representation talks</li></ul></div>
+        <div class="send"><h4>What to Send Me</h4><ul><li>Project title and type</li><li>Role description and sides</li><li>Self-tape deadline or audition date</li><li>Shoot dates, location and pay</li></ul><a class="btn butter" href="#book" data-pre="Acting / Casting">Send a Casting Call &rarr;</a></div>
+      </div>
+      <h4 class="next">What Happens Next</h4>
+      <ol class="road"><li><i>1</i><div><h4>Send the breakdown</h4><p>Share the role, sides and deadline.</p></div></li><li><i>2</i><div><h4>Confirm</h4><p>I reply within 24 hours with my availability.</p></div></li><li><i>3</i><div><h4>Audition</h4><p>I send a self-tape or come in to read.</p></div></li><li><i>4</i><div><h4>On set</h4><p>I learn my lines, rehearse and arrive on time.</p></div></li></ol>
+    </div>
+    <div class="bpanel" id="bp3" role="tabpanel" aria-labelledby="bt3" hidden>
+      <div class="bcols">
+        <div><h3>Host or Dance</h3><p>Events, launches, weddings, murder mysteries and stage performances.</p><ul class="good"><li>Event and launch hosting</li><li>Murder mysteries, birthdays and weddings</li><li>Kathak, K-pop, Bollywood, salsa, ballroom, Bhangra and line dancing</li></ul></div>
+        <div class="send"><h4>What to Send Me</h4><ul><li>Event date, time and venue</li><li>Type of event and guest count</li><li>Hosting, dance or both</li><li>Budget range, if you have one</li></ul><a class="btn butter" href="#book" data-pre="Hosting / Event">Book the Date &rarr;</a></div>
+      </div>
+      <h4 class="next">What Happens Next</h4>
+      <ol class="road"><li><i>1</i><div><h4>Send the details</h4><p>Share the date, venue and what you have in mind.</p></div></li><li><i>2</i><div><h4>Get a quote</h4><p>I reply within 24 hours with availability and a written quote.</p></div></li><li><i>3</i><div><h4>Plan</h4><p>We agree the run of show, music or script.</p></div></li><li><i>4</i><div><h4>Event day</h4><p>I arrive prepared and run my part as planned.</p></div></li></ol>
+    </div>
+    <p class="fine-note">Replies within 24 hours. Quotes in writing. Usage agreed up front. Rates shared on request. Timings are typical and can change per project.</p>
   </div></div>
 </section>
 
