@@ -117,13 +117,13 @@ var VIZ={reach:'<div class="vb"><span class="bub" style="width:84px;height:84px"
   $('barCopy').onclick=function(){copy(CONFIG.email,this,$('barMail'))};$('cm').onclick=function(){copy(CONFIG.email,this,$('mail'))};
   var SOC=[['Instagram',LINKS.instagram],['Modeling Account',LINKS.models],['IMDb',LINKS.imdb],['LinkedIn',LINKS.linkedin],['YouTube',LINKS.youtube],['TikTok',LINKS.tiktok]];
   var fd=$('find'),fs=$('fsoc');
-  SOC.forEach(function(s){var ok=okUrl(s[1]);if(!ok)return;var a=el('a',null,s[0]);a.href=s[1];a.target='_blank';a.rel='noopener';fd.appendChild(a);
-    var li=el('li'),b=el('a',null,s[0]);b.href=s[1];b.target='_blank';b.rel='noopener';li.appendChild(b);fs.appendChild(li)});
+  SOC.forEach(function(s){var ok=okUrl(s[1]);var a=ok?el('a',null,s[0]):el('span',null,s[0]+' (Soon)');if(ok){a.href=s[1];a.target='_blank';a.rel='noopener'}fd.appendChild(a);
+    var li=el('li',ok?'':'off');if(ok){var b=el('a',null,s[0]);b.href=s[1];b.target='_blank';b.rel='noopener';li.appendChild(b)}else li.textContent=s[0]+' (Soon)';fs.appendChild(li)});
   var lk=el('a',null,'Link Page');lk.href='#links';lk.setAttribute('data-links','');fd.appendChild(lk);
-  var imdb=$('imdbBtn');if(okUrl(LINKS.imdb)){imdb.href=LINKS.imdb}else{imdb.remove()}
+  var imdb=$('imdbBtn');if(okUrl(LINKS.imdb)){imdb.href=LINKS.imdb}else{imdb.setAttribute('aria-disabled','true');imdb.textContent='IMDb Coming Soon';imdb.removeAttribute('target')}
   // link-in-bio overlay
   var lkEl=$('links'),list=$('lkList');
-  function addLk(label,href,cls,inpage){var a;if(href){a=el('a',cls||'',label);a.href=href;if(!inpage){a.target='_blank';a.rel='noopener'}else a.onclick=function(){closeLinks()}}else{return}list.appendChild(a)}
+  function addLk(label,href,cls,inpage){var a;if(href){a=el('a',cls||'',label);a.href=href;if(!inpage){a.target='_blank';a.rel='noopener'}else a.onclick=function(){closeLinks()}}else{a=el('div','off',label+' (Soon)')}list.appendChild(a)}
   addLk('Book Me','#book','pri',true);addLk('Watch My Reel','#reel','',true);addLk('Gallery','#gallery','',true);addLk('Comp Card','#comp','',true);addLk('Work With Me','#ways','',true);addLk('Media Kit','#partner','',true);
   SOC.forEach(function(s){addLk(s[0],okUrl(s[1])?s[1]:'','',false)});
   var lkFrom=null;
@@ -161,7 +161,7 @@ var VIZ={reach:'<div class="vb"><span class="bub" style="width:84px;height:84px"
   var flip=$('flip');function doFlip(){flip.classList.toggle('back')}flip.onclick=doFlip;$('flipBtn').onclick=doFlip;
 
   document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('[data-cat]');if(!a)return;[].forEach.call($('gfilters').children,function(b){if(b.textContent===a.getAttribute('data-cat'))b.click()})});
-  var rb=$('resumeBtn');if(MEDIA.resume){rb.href=MEDIA.resume;rb.target='_blank';rb.rel='noopener'}else{rb.remove();var cs=document.querySelector('.cinema .sub');if(cs)cs.textContent='Festival selections for 2026.'}
+  var rb=$('resumeBtn');if(MEDIA.resume){rb.href=MEDIA.resume;rb.target='_blank';rb.rel='noopener'}else{rb.setAttribute('aria-disabled','true');rb.textContent='Acting Resume Coming Soon'}
 
   /* ---- form ---- */
   $('form').addEventListener('submit',function(e){e.preventDefault();var v=function(i){return $(i).value.trim()};var bad=['fn','fe','fm'].filter(function(i){return !v(i)||!$(i).checkValidity()});['fn','fe','fm'].forEach(function(i){$(i).setAttribute('aria-invalid',bad.indexOf(i)>-1)});$('ferr').hidden=!bad.length;
