@@ -34,7 +34,7 @@ var SLIDES=[
    {s:'sA',k:'img',m:'taxi',g:['#ffe3a8','#ffa6c9'],tag:'Editorial',href:'#gallery',cat:'Modeling'},
    {s:'sB',k:'img',m:'toyotaLook',g:['#ffc2d9','#f06ba4'],tag:'Commercial, Toyota'},
    {s:'sC',k:'img',g:['#e9c8ff','#ff8fbd'],tag:'Runway'},
-   {s:'sD',k:'viz',v:'reach',p:'Campaign reach'}]},
+   {s:'sD',k:'viz',v:'reach',p:'Campaign Reach'}]},
  {w:'Dance',type:'note',m:'danceReel',cap:'Dance Reel',g:['#e9c8ff','#ff9cc3'],text:'Want movement that holds the room?',btn:'Hire Me to Dance',cards:[
    {s:'sA',k:'link',p:'Dance',h:'Reel and Gallery',href:'#gallery',cat:'Dance'},
    {s:'sB',k:'list',p:'Dance',h:'Styles',items:['Kathak','K-pop','Bollywood','Line Dancing','Salsa','Ballroom','Bhangra']},
@@ -66,7 +66,7 @@ var FESTIVALS=['Oak Cliff Film Festival','Summer League Film Festival','Texas Ho
 var CREDITS={
  'Film and TV':{h:['Year','Title','Role','Production'],rows:[['2026','Feature film title','Supporting role','Production house'],['2025','Series title (S1)','Recurring','Network or platform'],['2025','Short film title','Lead','Studio'],['2024','Web series title','Guest','Platform']]},
  'Campaigns':{h:['Year','Campaign','Role','Brand'],rows:[['2026','Campaign title','Face of campaign','Lifestyle brand'],['2025','Beauty launch','Creator partner','Skincare label'],['2025','Festive collection','Model','Fashion label'],['2024','Product film','Lead','Consumer brand']]},
- 'Shows and stage':{h:['Year','Show','Role','Venue'],rows:[['2026','Fashion week show','Runway model','Designer label'],['2025','Dance showcase','Performer','Theatre or festival'],['2025','Live event','Host','Venue name'],['2024','Stage production','Ensemble','Theatre company']]}
+ 'Shows and Stage':{h:['Year','Show','Role','Venue'],rows:[['2026','Fashion week show','Runway model','Designer label'],['2025','Dance showcase','Performer','Theatre or festival'],['2025','Live event','Host','Venue name'],['2024','Stage production','Ensemble','Theatre company']]}
 };
 
 /* ===================== PAGE ===================== */
@@ -82,9 +82,9 @@ var CREDITS={
   var N=SLIDES.length,cur=-1,frame=$('frame'),cards=$('cards');
   function media(k){var u=k&&MEDIA[k];if(!u)return '';return /\.(mp4|webm|mov)$/i.test(u)?'<video class="mf" src="'+esc(u)+'" muted autoplay loop playsinline></video>':'<img class="mf" src="'+esc(u)+'" alt="">'}
   frame.innerHTML=SLIDES.map(function(s,i){var m=media(s.m);return '<div class="fs'+(m?' has':'')+'" style="background:linear-gradient(170deg,'+s.g[0]+','+s.g[1]+')">'+m+(m?'':'<div class="glow"></div>')+'<div class="word script">'+esc(s.w)+'</div>'+(m?'':'<div class="cap">'+esc(s.cap)+'</div>')+'</div>'}).join('');
-var VIZ={reach:'<div class="vb"><span class="bub" style="width:84px;height:84px">30M<small>views</small></span><span class="bub" style="width:56px;height:56px">7M<small>followers</small></span></div>',
- aud:'<div class="mini"><i style="--v:64.8%"></i><span>64.8% women<br>35.2% men</span></div><div class="mini"><i style="--v:67%"></i><span>67% aged<br>18 to 34</span></div>',
- host:'<div class="pic"><b>50</b> \uD83D\uDD0D murder mysteries<br><b>12</b> \uD83C\uDF82 birthdays<br><b>10</b> \uD83D\uDC8D weddings<br><b>30+</b> \uD83D\uDC83 dance, shoots, music videos, stage<br>\uD83C\uDF99\uFE0F Radio show host</div>'};
+var VIZ={reach:'<div class="vb"><span class="bub" style="width:84px;height:84px">30M<small>Views</small></span><span class="bub" style="width:56px;height:56px">7M<small>Followers</small></span></div>',
+ aud:'<div class="mini"><i style="--v:64.8%"></i><span>64.8% Women<br>35.2% Men</span></div><div class="mini"><i style="--v:67%"></i><span>67% Aged<br>18 to 34</span></div>',
+ host:'<div class="pic"><b>50</b> \uD83D\uDD0D Murder Mysteries<br><b>12</b> \uD83C\uDF82 Birthdays<br><b>10</b> \uD83D\uDC8D Weddings<br><b>30+</b> \uD83D\uDC83 Dance, Shoots, Music Videos, Stage<br>\uD83C\uDF99\uFE0F Radio Show Host</div>'};
   function cardHTML(c){
     if(c.k==='viz')return '<div class="fc note list viz '+c.s+'" aria-label="'+esc(c.p)+'"><p>'+esc(c.p)+'</p>'+VIZ[c.v]+'</div>';
     var data=c.cat?' data-cat="'+esc(c.cat)+'"':'';
@@ -117,13 +117,13 @@ var VIZ={reach:'<div class="vb"><span class="bub" style="width:84px;height:84px"
   $('barCopy').onclick=function(){copy(CONFIG.email,this,$('barMail'))};$('cm').onclick=function(){copy(CONFIG.email,this,$('mail'))};
   var SOC=[['Instagram',LINKS.instagram],['Modeling Account',LINKS.models],['IMDb',LINKS.imdb],['LinkedIn',LINKS.linkedin],['YouTube',LINKS.youtube],['TikTok',LINKS.tiktok]];
   var fd=$('find'),fs=$('fsoc');
-  SOC.forEach(function(s){var ok=okUrl(s[1]);var a=ok?el('a',null,s[0]):el('span',null,s[0]+' (soon)');if(ok){a.href=s[1];a.target='_blank';a.rel='noopener'}fd.appendChild(a);
-    var li=el('li',ok?'':'off');if(ok){var b=el('a',null,s[0]);b.href=s[1];b.target='_blank';b.rel='noopener';li.appendChild(b)}else li.textContent=s[0]+' (soon)';fs.appendChild(li)});
+  SOC.forEach(function(s){var ok=okUrl(s[1]);var a=ok?el('a',null,s[0]):el('span',null,s[0]+' (Soon)');if(ok){a.href=s[1];a.target='_blank';a.rel='noopener'}fd.appendChild(a);
+    var li=el('li',ok?'':'off');if(ok){var b=el('a',null,s[0]);b.href=s[1];b.target='_blank';b.rel='noopener';li.appendChild(b)}else li.textContent=s[0]+' (Soon)';fs.appendChild(li)});
   var lk=el('a',null,'Link Page');lk.href='#links';lk.setAttribute('data-links','');fd.appendChild(lk);
   var imdb=$('imdbBtn');if(okUrl(LINKS.imdb)){imdb.href=LINKS.imdb}else{imdb.setAttribute('aria-disabled','true');imdb.textContent='IMDb Coming Soon';imdb.removeAttribute('target')}
   // link-in-bio overlay
   var lkEl=$('links'),list=$('lkList');
-  function addLk(label,href,cls,inpage){var a;if(href){a=el('a',cls||'',label);a.href=href;if(!inpage){a.target='_blank';a.rel='noopener'}else a.onclick=function(){closeLinks()}}else{a=el('div','off',label+' (soon)')}list.appendChild(a)}
+  function addLk(label,href,cls,inpage){var a;if(href){a=el('a',cls||'',label);a.href=href;if(!inpage){a.target='_blank';a.rel='noopener'}else a.onclick=function(){closeLinks()}}else{a=el('div','off',label+' (Soon)')}list.appendChild(a)}
   addLk('Book Me','#book','pri',true);addLk('Watch My Reel','#reel','',true);addLk('Gallery','#gallery','',true);addLk('Comp Card','#comp','',true);addLk('Work With Me','#ways','',true);addLk('Brand Deals and Sponsorships','#partner','',true);
   SOC.forEach(function(s){addLk(s[0],okUrl(s[1])?s[1]:'','',false)});
   function openLinks(){lkEl.hidden=false;document.body.style.overflow='hidden';try{history.replaceState(null,'','#links')}catch(e){}}
@@ -134,7 +134,7 @@ var VIZ={reach:'<div class="vb"><span class="bub" style="width:84px;height:84px"
   if(location.hash==='#links')openLinks();addEventListener('hashchange',function(){if(location.hash==='#links')openLinks()});
 
   /* ---- logos / stats / parts ---- */
-  $('fests').innerHTML=FESTIVALS.map(function(f){return '<li><span>2026</span>'+esc(f)+'</li>'}).join('');
+  $('fests').innerHTML=FESTIVALS.map(function(f){return '<li><small>Official Selection</small><b>'+esc(f)+'</b><span>2026</span></li>'}).join('');
   $('parts').innerHTML=PARTS.map(function(p){return '<span>'+esc(p)+'</span>'}).join('');
   $('repName').textContent=AGENCY.name;$('repMail').textContent=AGENCY.contact;
 
@@ -414,7 +414,7 @@ function init3D(){
     var tag=document.createElement('a');tag.className='ktag';tag.href=href;tag.textContent=text+' \u2197';tag.hidden=true;document.body.appendChild(tag);
     var o={g:p,c:c,s:s,a:rest,v:0,sq:0,rest:rest,ph:ph++*1.1,tag:tag};pends.push(o);
     tag.addEventListener('click',function(){o.sq=1;o.v+=2.5});return o}
-  pend('heart',1.05,0,-2.6,chain,-1.7,'Book me','#book');pend('star',.6,2.6,-1.45,key,-.45,'Watch the reel','#reel');pend('mic',.55,-2.35,-4.0,key,-.45,'Host','#book');pend('clap',.62,2.45,-4.0,key,-.45,'Cast me','#book');pend('camera',.62,-2.5,-1.9,key,-.45,'Shoot','#book');
+  pend('heart',1.05,0,-2.6,chain,-1.7,'Book Me','#book');pend('star',.6,2.6,-1.45,key,-.45,'Watch the Reel','#reel');pend('mic',.55,-2.35,-4.0,key,-.45,'Host','#book');pend('clap',.62,2.45,-4.0,key,-.45,'Cast Me','#book');pend('camera',.62,-2.5,-1.9,key,-.45,'Shoot','#book');
 
   var mx=0,my=0,tx=0,ty=0,lastY=scrollY,vel=0,vec=new T.Vector3();
   addEventListener('pointermove',function(e){mx=e.clientX/innerWidth*2-1;my=e.clientY/innerHeight*2-1},{passive:true});
